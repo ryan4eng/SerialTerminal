@@ -1,4 +1,5 @@
-﻿using System;
+﻿using SerialTerminal.Main;
+using System;
 using System.Collections.Concurrent;
 using System.Collections.Generic;
 using System.Drawing;
@@ -49,6 +50,8 @@ namespace SerialTerminal.SerialTab {
         private bool dtrEnabled = false;
         private bool rtsEnabled = false;
         private bool portOpen = false;
+		private bool autoReopenComPort = false;
+        private CancellationTokenSource reOpenComportCts = new CancellationTokenSource();
 
         public class ButCloseArgs : EventArgs {
                 public enum ButCloseSource {
@@ -66,9 +69,10 @@ namespace SerialTerminal.SerialTab {
 
         private SemaphoreSlim sbSemaphore = new SemaphoreSlim(1);
 		public SerialTab(ComboBox serial_ComDropDown, RichTextBox _logTB) {
-			comPortDropDown = serial_ComDropDown;
+			this.comPortDropDown = serial_ComDropDown;
 			this.logTB = _logTB;
-			sp.WriteTimeout = 1000;
+
+            sp.WriteTimeout = 1000;
 
 			if (Config.Data.Serial_LogDirectory == null ||
 				(!Directory.Exists(Config.Data.Serial_LogDirectory) && !Config.Data.Serial_LogDirectory.Equals(""))) {
@@ -115,9 +119,9 @@ namespace SerialTerminal.SerialTab {
 		//if pause is checked, log and buffer continue to update but the screen doesn't
 		public void Pause(bool paused) {
 			if (paused)
-				pauseLogUpdates = true;
+				this.pauseLogUpdates = true;
 			else
-				pauseLogUpdates = false;
+				this.pauseLogUpdates = false;
 		}
 
 
@@ -126,7 +130,10 @@ namespace SerialTerminal.SerialTab {
             this.timeStamp = en_time_stamp;
         }
 
-        
+        public void ReopenAutomatically(bool reopenAutomatically) {
+			this.autoReopenComPort = reopenAutomatically;
+		}
+
         public void serial_ComDropDown_Event(object sender, EventArgs e) {
 			comPortDropDown.Items.Clear();
 
@@ -179,7 +186,7 @@ namespace SerialTerminal.SerialTab {
 				}
 				catch (Exception) {
                     //port closed due to some err? let ui know
-                    buttonCloseComms_Click(this, new ButCloseArgs(false));
+                    buttonCloseComms_Click(false, false);
                     return;
 				}
 			}
@@ -314,8 +321,6 @@ namespace SerialTerminal.SerialTab {
                     return;
                 }
 
-                
-
 				int baud;
 				if (!int.TryParse(baud_rate, out baud)) {
 					PreprocessAppend("Cannot Open: " + Config.Data.ComPort + ". Bad baud rate\r\n", Color.Red, true);
@@ -337,29 +342,106 @@ namespace SerialTerminal.SerialTab {
 
 				//serialPort.DataReceived += new System.IO.Ports.SerialDataReceivedEventHandler(DataReceived_Event);
                 this.openPortThread = new Thread(new ThreadStart(() => {
-                    try {
-                        sp.Open();
-                        SetCommButt(true, com_port);
+					/**
+					 * 1. Open the port and remain inside, in case the checkbox is checked.
+					 * 2. If port closes and checkbox is checked, reopen the port.
+					 * 3. if port is open check is checked, and it retrying. if the box is unchecked, output message that its no longer trying to reopen.
+					 * 4. If the port is closed and the checkbox is unchecked, exit the thread.
+					 */
+					try
+					{
+						bool openPort = true;
+						bool openClicked = true;
+						while (true)
+						{
+							while (sp.IsOpen)
+							{
+								try { 
+									Thread.Sleep(1000);
+								}
+								catch (ThreadInterruptedException)
+								{
+									openPortThread = null;
+									return;
+								}
+							}
 
-                        rxThread = new Thread(new ThreadStart(DataReceived_Threaded));
-                        rxThread.IsBackground = true;
-                        rxThread.Start();
+							if (openPort) {
+								/* Open the port */
+								try
+								{
+									sp.Open();
+									SetCommButt(true, com_port);
 
-                        //SerialComPortStatus = GLOBAL.COM_OPEN;
-                        PreprocessAppend($"Comport Opened '{Config.Data.ComPort}'\r\n", Color.Green, true);
+									if (rxThread != null)
+									{
+										rxThread.Interrupt();
+									}
 
-                        this.portOpen = true;
-                    }
-                    catch (Exception err) {
-                        if (err is IOException && err.Message.ToString().StartsWith("The parameter is incorrect."))
-                        {
-                            PreprocessAppend($"Cannot Open '{Config.Data.ComPort}' port - parameter error. Check Stop and parity bits.\r\n", Color.Red, true);
+                                    rxThread = new Thread(new ThreadStart(DataReceived_Threaded));
+									rxThread.IsBackground = true;
+									rxThread.Start();
+
+									//SerialComPortStatus = GLOBAL.COM_OPEN;
+									PreprocessAppend($"Comport Opened '{Config.Data.ComPort}'\r\n", Color.Green, true);
+
+									this.portOpen = true;
+									openClicked = false;
+
+                                }
+								catch (Exception err)
+								{
+									if (err is IOException && err.Message.ToString().StartsWith("The parameter is incorrect."))
+									{
+										if (openClicked)
+											PreprocessAppend($"Cannot Open '{Config.Data.ComPort}' port - parameter error. Check Stop and parity bits.\r\n", Color.Red, true);
+									}
+									else if (err is UnauthorizedAccessException)
+									{
+                                        if (openClicked)
+                                            PreprocessAppend($"Cannot Open '{Config.Data.ComPort}' - is it open elsewhere?\r\n", Color.Red, true);
+									}
+									else
+									{
+                                        if (openClicked)
+                                            PreprocessAppend($"Cannot Open '{Config.Data.ComPort}' port not available\r\n", Color.Red, true);
+									}
+								}
+							}
+							else
+							{
+                                //time to break out!
+								buttonCloseComms_Click(false, true);
+                                openPortThread = null;  //finished!
+								return;
+                            }
+
+							/* Add inline delay regardless if set or not. Allows the system to JUMP in and out of this continuously */
+							while (sp.IsOpen)
+							{
+                                try
+                                {
+                                    Thread.Sleep(1000);
+                                }
+                                catch (ThreadInterruptedException)
+                                {
+                                    openPortThread = null;
+                                    return;
+                                }
+                            }
+
+                            if (!this.autoReopenComPort)
+							{
+                                openPortThread = null;
+                                return;
+							}
                         }
-                        else
-                        {
-                            PreprocessAppend($"Cannot Open '{Config.Data.ComPort}' port not available\r\n", Color.Red, true);
-                        }
+
                     }
+					catch (ThreadInterruptedException) {
+						/* We are already closing here */
+					}
+
                     openPortThread = null;  //finished!
                 }));
                 this.openPortThread.Start();
@@ -393,32 +475,48 @@ namespace SerialTerminal.SerialTab {
             }
         }
 
-        public void buttonCloseComms_Click(object sender, ButCloseArgs e) {
-            if (!this.portOpen) {
-                return;
-            }
+        public void buttonCloseComms_Click(bool userClosed, bool reopenEnded) {
+			if (userClosed)
+			{
+				if (!this.portOpen)
+				{
+					return;
+				}
 
-            this.portOpen = false;
+				this.portOpen = false;
 
-            try {
-                if (this.openPortThread != null) {
-                    this.openPortThread.Abort();
+				try
+				{
+					if (this.openPortThread != null)
+					{
+						this.openPortThread.Interrupt();
+						//this.openPortThread.Abort();
+					}
+
+					if (sp.IsOpen)
+					{
+						sp.Close();
+					}
+				}
+				catch (Exception)
+				{
+					if (!reopenEnded)
+						PreprocessAppend("Closing err - likely already closed\n", Color.Red, true);
                 }
 
-                if (sp.IsOpen) {
-                    sp.Close();
-                }
-            }
-            catch (Exception) {
-				PreprocessAppend("Closing err - likely already closed\n", Color.Red, true);
+                SetCommButt(false, "");
             }
 
-            SetCommButt(false, "");
-
-            if (e.Status == ButCloseArgs.ButCloseSource.BUTTON_CLOSE)
-                PreprocessAppend("Comport Closed\r\n", Color.Red, true);
-            else
-                PreprocessAppend("Comport Closed - Did the device disconnect?\r\n", Color.Red, true);
+			if (!reopenEnded)
+			{
+				if (userClosed)
+					PreprocessAppend("Comport Closed\r\n", Color.Red, true);
+				else if (this.autoReopenComPort)
+					PreprocessAppend("Comport Closed - Did the device disconnect? Attempting reconnection...\r\n", Color.Red, true);
+				else
+					PreprocessAppend("Comport Closed - Did the device disconnect?\r\n", Color.Red, true);
+			}
+                
         }
 		/// <summary>
 		/// /////////////////////////////////////////////////////////////////////////////////

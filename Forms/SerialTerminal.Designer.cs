@@ -586,6 +586,7 @@
             this.tabUdpServer_RightClick_TxtDisp_AllHex = new System.Windows.Forms.ToolStripMenuItem();
             this.tabUdpServer_RightClick_OpenDir = new System.Windows.Forms.ToolStripMenuItem();
             this.tabUdpServer_RightClick_OpenFile = new System.Windows.Forms.ToolStripMenuItem();
+            this.cbSerialReOpen = new System.Windows.Forms.CheckBox();
             this.tabControl.SuspendLayout();
             this.tabSerial.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.tabSerial_splitContainer1)).BeginInit();
@@ -646,7 +647,7 @@
             "500000",
             "921600",
             "1000000"});
-            this.tabSerial_ddBaudRate.Location = new System.Drawing.Point(65, 318);
+            this.tabSerial_ddBaudRate.Location = new System.Drawing.Point(65, 333);
             this.tabSerial_ddBaudRate.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tabSerial_ddBaudRate.Name = "tabSerial_ddBaudRate";
             this.tabSerial_ddBaudRate.Size = new System.Drawing.Size(112, 22);
@@ -668,7 +669,7 @@
             this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft JhengHei UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(3, 321);
+            this.label1.Location = new System.Drawing.Point(3, 336);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(60, 14);
             this.label1.TabIndex = 14;
@@ -679,7 +680,7 @@
             this.label2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft JhengHei UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(3, 292);
+            this.label2.Location = new System.Drawing.Point(3, 307);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(56, 14);
             this.label2.TabIndex = 16;
@@ -694,7 +695,7 @@
             this.tabSerial_ddComPort.FormattingEnabled = true;
             this.tabSerial_ddComPort.IntegralHeight = false;
             this.tabSerial_ddComPort.ItemHeight = 14;
-            this.tabSerial_ddComPort.Location = new System.Drawing.Point(65, 289);
+            this.tabSerial_ddComPort.Location = new System.Drawing.Point(65, 304);
             this.tabSerial_ddComPort.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tabSerial_ddComPort.Name = "tabSerial_ddComPort";
             this.tabSerial_ddComPort.Size = new System.Drawing.Size(112, 22);
@@ -728,6 +729,7 @@
             // tabSerial
             // 
             this.tabSerial.BackColor = System.Drawing.SystemColors.Control;
+            this.tabSerial.Controls.Add(this.cbSerialReOpen);
             this.tabSerial.Controls.Add(this.tabSerial_cbTimeStamp);
             this.tabSerial.Controls.Add(this.tabSerial_panDSR);
             this.tabSerial.Controls.Add(this.label73);
@@ -763,7 +765,7 @@
             // 
             this.tabSerial_cbTimeStamp.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.tabSerial_cbTimeStamp.AutoSize = true;
-            this.tabSerial_cbTimeStamp.Location = new System.Drawing.Point(102, 450);
+            this.tabSerial_cbTimeStamp.Location = new System.Drawing.Point(102, 465);
             this.tabSerial_cbTimeStamp.Name = "tabSerial_cbTimeStamp";
             this.tabSerial_cbTimeStamp.Size = new System.Drawing.Size(87, 18);
             this.tabSerial_cbTimeStamp.TabIndex = 129;
@@ -773,7 +775,7 @@
             // tabSerial_panDSR
             // 
             this.tabSerial_panDSR.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.tabSerial_panDSR.Location = new System.Drawing.Point(55, 450);
+            this.tabSerial_panDSR.Location = new System.Drawing.Point(55, 465);
             this.tabSerial_panDSR.Name = "tabSerial_panDSR";
             this.tabSerial_panDSR.Size = new System.Drawing.Size(16, 16);
             this.tabSerial_panDSR.TabIndex = 127;
@@ -782,7 +784,7 @@
             // 
             this.label73.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label73.AutoSize = true;
-            this.label73.Location = new System.Drawing.Point(72, 451);
+            this.label73.Location = new System.Drawing.Point(72, 466);
             this.label73.Name = "label73";
             this.label73.Size = new System.Drawing.Size(28, 14);
             this.label73.TabIndex = 128;
@@ -792,7 +794,7 @@
             // 
             this.label72.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label72.AutoSize = true;
-            this.label72.Location = new System.Drawing.Point(26, 451);
+            this.label72.Location = new System.Drawing.Point(26, 466);
             this.label72.Name = "label72";
             this.label72.Size = new System.Drawing.Size(26, 14);
             this.label72.TabIndex = 127;
@@ -801,7 +803,7 @@
             // tabSerial_panCTS
             // 
             this.tabSerial_panCTS.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.tabSerial_panCTS.Location = new System.Drawing.Point(9, 450);
+            this.tabSerial_panCTS.Location = new System.Drawing.Point(9, 465);
             this.tabSerial_panCTS.Name = "tabSerial_panCTS";
             this.tabSerial_panCTS.Size = new System.Drawing.Size(16, 16);
             this.tabSerial_panCTS.TabIndex = 126;
@@ -810,7 +812,7 @@
             // 
             this.tabSerial_cbPause.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.tabSerial_cbPause.AutoSize = true;
-            this.tabSerial_cbPause.Location = new System.Drawing.Point(102, 430);
+            this.tabSerial_cbPause.Location = new System.Drawing.Point(102, 445);
             this.tabSerial_cbPause.Name = "tabSerial_cbPause";
             this.tabSerial_cbPause.Size = new System.Drawing.Size(57, 18);
             this.tabSerial_cbPause.TabIndex = 125;
@@ -845,7 +847,7 @@
             // 
             this.tabSerial_cbDTR.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.tabSerial_cbDTR.AutoSize = true;
-            this.tabSerial_cbDTR.Location = new System.Drawing.Point(56, 430);
+            this.tabSerial_cbDTR.Location = new System.Drawing.Point(56, 445);
             this.tabSerial_cbDTR.Name = "tabSerial_cbDTR";
             this.tabSerial_cbDTR.Size = new System.Drawing.Size(47, 18);
             this.tabSerial_cbDTR.TabIndex = 104;
@@ -856,7 +858,7 @@
             // 
             this.tabSerial_cbRTS.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.tabSerial_cbRTS.AutoSize = true;
-            this.tabSerial_cbRTS.Location = new System.Drawing.Point(10, 430);
+            this.tabSerial_cbRTS.Location = new System.Drawing.Point(10, 445);
             this.tabSerial_cbRTS.Name = "tabSerial_cbRTS";
             this.tabSerial_cbRTS.Size = new System.Drawing.Size(45, 18);
             this.tabSerial_cbRTS.TabIndex = 103;
@@ -1836,7 +1838,7 @@
             "1",
             "2",
             "1.5"});
-            this.tabSerial_ddStopBits.Location = new System.Drawing.Point(65, 403);
+            this.tabSerial_ddStopBits.Location = new System.Drawing.Point(65, 418);
             this.tabSerial_ddStopBits.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tabSerial_ddStopBits.Name = "tabSerial_ddStopBits";
             this.tabSerial_ddStopBits.Size = new System.Drawing.Size(112, 22);
@@ -1847,7 +1849,7 @@
             this.label24.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label24.AutoSize = true;
             this.label24.Font = new System.Drawing.Font("Microsoft JhengHei UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label24.Location = new System.Drawing.Point(3, 406);
+            this.label24.Location = new System.Drawing.Point(3, 421);
             this.label24.Name = "label24";
             this.label24.Size = new System.Drawing.Size(53, 14);
             this.label24.TabIndex = 99;
@@ -1865,7 +1867,7 @@
             "Even",
             "Mark",
             "Space"});
-            this.tabSerial_ddParity.Location = new System.Drawing.Point(65, 374);
+            this.tabSerial_ddParity.Location = new System.Drawing.Point(65, 389);
             this.tabSerial_ddParity.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tabSerial_ddParity.Name = "tabSerial_ddParity";
             this.tabSerial_ddParity.Size = new System.Drawing.Size(112, 22);
@@ -1876,7 +1878,7 @@
             this.label23.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label23.AutoSize = true;
             this.label23.Font = new System.Drawing.Font("Microsoft JhengHei UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label23.Location = new System.Drawing.Point(3, 377);
+            this.label23.Location = new System.Drawing.Point(3, 392);
             this.label23.Name = "label23";
             this.label23.Size = new System.Drawing.Size(37, 14);
             this.label23.TabIndex = 97;
@@ -1891,7 +1893,7 @@
             this.tabSerial_ddDataBits.Items.AddRange(new object[] {
             "7",
             "8"});
-            this.tabSerial_ddDataBits.Location = new System.Drawing.Point(65, 346);
+            this.tabSerial_ddDataBits.Location = new System.Drawing.Point(65, 361);
             this.tabSerial_ddDataBits.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tabSerial_ddDataBits.Name = "tabSerial_ddDataBits";
             this.tabSerial_ddDataBits.Size = new System.Drawing.Size(112, 22);
@@ -1902,7 +1904,7 @@
             this.label11.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.label11.AutoSize = true;
             this.label11.Font = new System.Drawing.Font("Microsoft JhengHei UI", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.Location = new System.Drawing.Point(3, 349);
+            this.label11.Location = new System.Drawing.Point(3, 364);
             this.label11.Name = "label11";
             this.label11.Size = new System.Drawing.Size(53, 14);
             this.label11.TabIndex = 86;
@@ -6836,6 +6838,17 @@
             this.tabUdpServer_RightClick_OpenFile.Size = new System.Drawing.Size(196, 22);
             this.tabUdpServer_RightClick_OpenFile.Text = "Open Log File";
             // 
+            // cbSerialReOpen
+            // 
+            this.cbSerialReOpen.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.cbSerialReOpen.AutoSize = true;
+            this.cbSerialReOpen.Location = new System.Drawing.Point(6, 282);
+            this.cbSerialReOpen.Name = "cbSerialReOpen";
+            this.cbSerialReOpen.Size = new System.Drawing.Size(149, 18);
+            this.cbSerialReOpen.TabIndex = 129;
+            this.cbSerialReOpen.Text = "Reopen when Available";
+            this.cbSerialReOpen.UseVisualStyleBackColor = true;
+            // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 14F);
@@ -7463,6 +7476,7 @@
         private System.Windows.Forms.Button tabUdpSvr_butDisconnect;
         private System.Windows.Forms.Label label96;
         private ListBox tabUdpSvr_lbClientList;
+        private System.Windows.Forms.CheckBox cbSerialReOpen;
     }
 }
 

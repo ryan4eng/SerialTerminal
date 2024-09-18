@@ -184,11 +184,15 @@ namespace SerialTerminal.Main {
             tabSerial_ddComPort.DropDown += new System.EventHandler(cSerial.serial_ComDropDown_Event);
 
             tabSerial_butOpen.Click += (s, EventArgs) => { cSerial.buttonOpenComms_Click(s, EventArgs, tabSerial_ddComPort.Text, tabSerial_ddBaudRate.Text, tabSerial_ddDataBits.Text, (System.IO.Ports.Parity)tabSerial_ddParity.SelectedIndex, (System.IO.Ports.StopBits)tabSerial_ddStopBits.SelectedIndex); };
-            tabSerial_butClose.Click += (s, EventArgs) => { cSerial.buttonCloseComms_Click(s, new SerialTab.SerialTab.ButCloseArgs(true)); };
+            tabSerial_butClose.Click += (s, EventArgs) => { cSerial.buttonCloseComms_Click(true, false); };
             tabSerial_cbRTS.CheckedChanged += (s, EventArgs) => { cSerial.rtsCheckBox_CheckedChanged(s, EventArgs, tabSerial_cbRTS.Checked); };
             tabSerial_cbDTR.CheckedChanged += (s, EventArgs) => { cSerial.dtrCheckBox_CheckedChanged(s, EventArgs, tabSerial_cbDTR.Checked); };
             tabSerial_cbPause.CheckedChanged += (s, EventArgs) => { cSerial.Pause(tabSerial_cbPause.Checked); };
             tabSerial_cbTimeStamp.CheckedChanged += (s, EventArgs) => { cSerial.TimeStamp(tabSerial_cbTimeStamp.Checked); };
+
+            this.cbSerialReOpen.CheckedChanged += (s, EventArgs) => {
+                cSerial.ReopenAutomatically(this.cbSerialReOpen.Checked);
+            };
 
             if (Config.Data.Serial_DisplayLevel == GLOBAL.HEX_LEVEL_NONE) {
                 tabSerial_rightClick_NoSpecial.Checked = true;
