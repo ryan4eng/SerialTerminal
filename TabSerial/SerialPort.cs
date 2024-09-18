@@ -409,7 +409,7 @@ namespace SerialTerminal.SerialTab {
                     sp.Close();
                 }
             }
-            catch (Exception err) {
+            catch (Exception) {
 				PreprocessAppend("Closing err - likely already closed\n", Color.Red, true);
             }
 
@@ -433,10 +433,6 @@ namespace SerialTerminal.SerialTab {
 				this.hex = hex;
 				this.line_feed = line_feed;
 			}
-		}
-
-		public void bootloaderProgram_Click(object sender, EventArgs e) {
-
 		}
 
 		public void rtsCheckBox_CheckedChanged(object sender, EventArgs e, bool cb_checked) {

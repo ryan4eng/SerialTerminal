@@ -44,7 +44,6 @@
             this.label72 = new System.Windows.Forms.Label();
             this.tabSerial_panCTS = new System.Windows.Forms.Panel();
             this.tabSerial_cbPause = new System.Windows.Forms.CheckBox();
-            this.tabSerial_butCancel = new System.Windows.Forms.Button();
             this.tabSerial_butClose = new System.Windows.Forms.Button();
             this.tabSerial_butClear = new System.Windows.Forms.Button();
             this.tabSerial_cbDTR = new System.Windows.Forms.CheckBox();
@@ -139,7 +138,6 @@
             this.label23 = new System.Windows.Forms.Label();
             this.tabSerial_ddDataBits = new System.Windows.Forms.ComboBox();
             this.label11 = new System.Windows.Forms.Label();
-            this.tabSerial_butSerialProg = new System.Windows.Forms.Button();
             this.tabSerial_tbLog = new System.Windows.Forms.RichTextBox();
             this.tabTcpClient = new System.Windows.Forms.TabPage();
             this.tabTcp_splitContainer = new System.Windows.Forms.SplitContainer();
@@ -421,14 +419,100 @@
             this.label91 = new System.Windows.Forms.Label();
             this.label92 = new System.Windows.Forms.Label();
             this.tabUdpClient_butSend14 = new System.Windows.Forms.Button();
-            this.tabProgram = new System.Windows.Forms.TabPage();
-            this.label51 = new System.Windows.Forms.Label();
-            this.tabProg_tbSpiFile = new System.Windows.Forms.TextBox();
-            this.tabProg_butSpiBrowse = new System.Windows.Forms.Button();
-            this.tabProg_ButClearLog = new System.Windows.Forms.Button();
-            this.tabProg_butSpiStop = new System.Windows.Forms.Button();
-            this.prog_Log_TB = new System.Windows.Forms.RichTextBox();
-            this.tabProg_butSpiStart = new System.Windows.Forms.Button();
+            this.tabUdpServer = new System.Windows.Forms.TabPage();
+            this.tabUdpSvr_butDisconnect = new System.Windows.Forms.Button();
+            this.label96 = new System.Windows.Forms.Label();
+            this.tabUdpSvr_lbClientList = new SerialTerminal.ListBox();
+            this.tabUdpServer_butClear = new System.Windows.Forms.Button();
+            this.tabUdpServer_butClose = new System.Windows.Forms.Button();
+            this.tabUdpServer_tbLog = new System.Windows.Forms.RichTextBox();
+            this.label95 = new System.Windows.Forms.Label();
+            this.tabUdpServer_tbPort = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_butOpen = new System.Windows.Forms.Button();
+            this.tabUdpServer_splitContainer = new System.Windows.Forms.SplitContainer();
+            this.tabUdpServer_butSend1 = new System.Windows.Forms.Button();
+            this.tabUdpServer_cbLFSend8 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend7 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend6 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend5 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend4 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend3 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend2 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend1 = new System.Windows.Forms.CheckBox();
+            this.label97 = new System.Windows.Forms.Label();
+            this.tabUdpServer_cbHexSend8 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbHexSend7 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbHexSend6 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbHexSend5 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbHexSend4 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbHexSend3 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbHexSend2 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbHexSend1 = new System.Windows.Forms.CheckBox();
+            this.label98 = new System.Windows.Forms.Label();
+            this.tabUdpServer_tbSend1 = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_tbSend6 = new System.Windows.Forms.TextBox();
+            this.label99 = new System.Windows.Forms.Label();
+            this.tabUdpServer_butSend7 = new System.Windows.Forms.Button();
+            this.tabUdpServer_butSend6 = new System.Windows.Forms.Button();
+            this.label100 = new System.Windows.Forms.Label();
+            this.tabUdpServer_tbSend7 = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_butSend2 = new System.Windows.Forms.Button();
+            this.tabUdpServer_tbSend5 = new System.Windows.Forms.TextBox();
+            this.label101 = new System.Windows.Forms.Label();
+            this.tabUdpServer_butSend8 = new System.Windows.Forms.Button();
+            this.tabUdpServer_tbSend2 = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_butSend5 = new System.Windows.Forms.Button();
+            this.label102 = new System.Windows.Forms.Label();
+            this.tabUdpServer_tbSend8 = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_butSend3 = new System.Windows.Forms.Button();
+            this.tabUdpServer_tbSend4 = new System.Windows.Forms.TextBox();
+            this.label103 = new System.Windows.Forms.Label();
+            this.label104 = new System.Windows.Forms.Label();
+            this.tabUdpServer_tbSend3 = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_butSend4 = new System.Windows.Forms.Button();
+            this.label105 = new System.Windows.Forms.Label();
+            this.tabUdpServer_butSend9 = new System.Windows.Forms.Button();
+            this.label106 = new System.Windows.Forms.Label();
+            this.tabUdpServer_cbLFSend16 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend15 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbHexSend16 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend14 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_tbSend9 = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_cbLFSend13 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbHexSend15 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend12 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend11 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbHexSend14 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbLFSend10 = new System.Windows.Forms.CheckBox();
+            this.label107 = new System.Windows.Forms.Label();
+            this.tabUdpServer_cbLFSend9 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_cbHexSend13 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_butSend10 = new System.Windows.Forms.Button();
+            this.tabUdpServer_cbHexSend12 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_tbSend16 = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_cbHexSend11 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_tbSend10 = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_cbHexSend10 = new System.Windows.Forms.CheckBox();
+            this.label108 = new System.Windows.Forms.Label();
+            this.tabUdpServer_cbHexSend9 = new System.Windows.Forms.CheckBox();
+            this.tabUdpServer_butSend11 = new System.Windows.Forms.Button();
+            this.tabUdpServer_butSend16 = new System.Windows.Forms.Button();
+            this.tabUdpServer_tbSend11 = new System.Windows.Forms.TextBox();
+            this.label109 = new System.Windows.Forms.Label();
+            this.label110 = new System.Windows.Forms.Label();
+            this.tabUdpServer_tbSend15 = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_butSend12 = new System.Windows.Forms.Button();
+            this.label111 = new System.Windows.Forms.Label();
+            this.tabUdpServer_tbSend12 = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_butSend15 = new System.Windows.Forms.Button();
+            this.tabUdpServer_butSend13 = new System.Windows.Forms.Button();
+            this.label112 = new System.Windows.Forms.Label();
+            this.label113 = new System.Windows.Forms.Label();
+            this.tabUdpServer_tbSend14 = new System.Windows.Forms.TextBox();
+            this.tabUdpServer_tbSend13 = new System.Windows.Forms.TextBox();
+            this.label114 = new System.Windows.Forms.Label();
+            this.label115 = new System.Windows.Forms.Label();
+            this.tabUdpServer_butSend14 = new System.Windows.Forms.Button();
             this.tabUtil = new System.Windows.Forms.TabPage();
             this.label71 = new System.Windows.Forms.Label();
             this.tabUtil_butCrcHexAscii = new System.Windows.Forms.Button();
@@ -492,6 +576,16 @@
             this.tabUdpClient_RightClick_TxtDisp_AllHex = new System.Windows.Forms.ToolStripMenuItem();
             this.tabUdpClient_RightClick_OpenDir = new System.Windows.Forms.ToolStripMenuItem();
             this.tabUdpClient_RightClick_OpenFile = new System.Windows.Forms.ToolStripMenuItem();
+            this.tabUdpServer_contextMenuStrip = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.tabUdpServer_RightClick_Clear = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripSeparator5 = new System.Windows.Forms.ToolStripSeparator();
+            this.toolStripMenuItem5 = new System.Windows.Forms.ToolStripMenuItem();
+            this.tabUdpServer_RightClick_TxtDisp_None = new System.Windows.Forms.ToolStripMenuItem();
+            this.tabUdpServer_RightClick_TxtDisp_Normal = new System.Windows.Forms.ToolStripMenuItem();
+            this.tabUdpServer_RightClick_TxtDisp_AllHexExceptNL = new System.Windows.Forms.ToolStripMenuItem();
+            this.tabUdpServer_RightClick_TxtDisp_AllHex = new System.Windows.Forms.ToolStripMenuItem();
+            this.tabUdpServer_RightClick_OpenDir = new System.Windows.Forms.ToolStripMenuItem();
+            this.tabUdpServer_RightClick_OpenFile = new System.Windows.Forms.ToolStripMenuItem();
             this.tabControl.SuspendLayout();
             this.tabSerial.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.tabSerial_splitContainer1)).BeginInit();
@@ -513,13 +607,18 @@
             this.tabUdpClient_splitContainer.Panel1.SuspendLayout();
             this.tabUdpClient_splitContainer.Panel2.SuspendLayout();
             this.tabUdpClient_splitContainer.SuspendLayout();
-            this.tabProgram.SuspendLayout();
+            this.tabUdpServer.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.tabUdpServer_splitContainer)).BeginInit();
+            this.tabUdpServer_splitContainer.Panel1.SuspendLayout();
+            this.tabUdpServer_splitContainer.Panel2.SuspendLayout();
+            this.tabUdpServer_splitContainer.SuspendLayout();
             this.tabUtil.SuspendLayout();
             this.menuStrip1.SuspendLayout();
             this.tabSerial_rightClickContextMain.SuspendLayout();
             this.tabTcpClient_contextMenuStrip.SuspendLayout();
             this.tabTcpSvr_contextMenuStrip.SuspendLayout();
             this.tabUdpClient_contextMenuStrip.SuspendLayout();
+            this.tabUdpServer_contextMenuStrip.SuspendLayout();
             this.SuspendLayout();
             // 
             // tabSerial_ddBaudRate
@@ -617,7 +716,7 @@
             this.tabControl.Controls.Add(this.tabTcpClient);
             this.tabControl.Controls.Add(this.tabTcpServer);
             this.tabControl.Controls.Add(this.tabUdpClient);
-            this.tabControl.Controls.Add(this.tabProgram);
+            this.tabControl.Controls.Add(this.tabUdpServer);
             this.tabControl.Controls.Add(this.tabUtil);
             this.tabControl.Location = new System.Drawing.Point(-4, 24);
             this.tabControl.Name = "tabControl";
@@ -635,7 +734,6 @@
             this.tabSerial.Controls.Add(this.label72);
             this.tabSerial.Controls.Add(this.tabSerial_panCTS);
             this.tabSerial.Controls.Add(this.tabSerial_cbPause);
-            this.tabSerial.Controls.Add(this.tabSerial_butCancel);
             this.tabSerial.Controls.Add(this.tabSerial_butClose);
             this.tabSerial.Controls.Add(this.tabSerial_butClear);
             this.tabSerial.Controls.Add(this.tabSerial_cbDTR);
@@ -647,7 +745,6 @@
             this.tabSerial.Controls.Add(this.label23);
             this.tabSerial.Controls.Add(this.tabSerial_ddDataBits);
             this.tabSerial.Controls.Add(this.label11);
-            this.tabSerial.Controls.Add(this.tabSerial_butSerialProg);
             this.tabSerial.Controls.Add(this.tabSerial_tbLog);
             this.tabSerial.Controls.Add(this.tabSerial_ddBaudRate);
             this.tabSerial.Controls.Add(this.tabSerial_butOpen);
@@ -719,17 +816,6 @@
             this.tabSerial_cbPause.TabIndex = 125;
             this.tabSerial_cbPause.Text = "Pause";
             this.tabSerial_cbPause.UseVisualStyleBackColor = true;
-            // 
-            // tabSerial_butCancel
-            // 
-            this.tabSerial_butCancel.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.tabSerial_butCancel.Enabled = false;
-            this.tabSerial_butCancel.Location = new System.Drawing.Point(107, 468);
-            this.tabSerial_butCancel.Name = "tabSerial_butCancel";
-            this.tabSerial_butCancel.Size = new System.Drawing.Size(49, 23);
-            this.tabSerial_butCancel.TabIndex = 124;
-            this.tabSerial_butCancel.Text = "Cancel";
-            this.tabSerial_butCancel.UseVisualStyleBackColor = true;
             // 
             // tabSerial_butClose
             // 
@@ -1821,16 +1907,6 @@
             this.label11.Size = new System.Drawing.Size(53, 14);
             this.label11.TabIndex = 86;
             this.label11.Text = "Data Bits";
-            // 
-            // tabSerial_butSerialProg
-            // 
-            this.tabSerial_butSerialProg.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.tabSerial_butSerialProg.Location = new System.Drawing.Point(6, 468);
-            this.tabSerial_butSerialProg.Name = "tabSerial_butSerialProg";
-            this.tabSerial_butSerialProg.Size = new System.Drawing.Size(95, 23);
-            this.tabSerial_butSerialProg.TabIndex = 74;
-            this.tabSerial_butSerialProg.Text = "Serial Program";
-            this.tabSerial_butSerialProg.UseVisualStyleBackColor = true;
             // 
             // tabSerial_tbLog
             // 
@@ -5084,95 +5160,1089 @@
             this.tabUdpClient_butSend14.Text = "Send";
             this.tabUdpClient_butSend14.UseVisualStyleBackColor = true;
             // 
-            // tabProgram
+            // tabUdpServer
             // 
-            this.tabProgram.BackColor = System.Drawing.SystemColors.Control;
-            this.tabProgram.Controls.Add(this.label51);
-            this.tabProgram.Controls.Add(this.tabProg_tbSpiFile);
-            this.tabProgram.Controls.Add(this.tabProg_butSpiBrowse);
-            this.tabProgram.Controls.Add(this.tabProg_ButClearLog);
-            this.tabProgram.Controls.Add(this.tabProg_butSpiStop);
-            this.tabProgram.Controls.Add(this.prog_Log_TB);
-            this.tabProgram.Controls.Add(this.tabProg_butSpiStart);
-            this.tabProgram.Location = new System.Drawing.Point(4, 23);
-            this.tabProgram.Name = "tabProgram";
-            this.tabProgram.Padding = new System.Windows.Forms.Padding(3);
-            this.tabProgram.Size = new System.Drawing.Size(897, 497);
-            this.tabProgram.TabIndex = 4;
-            this.tabProgram.Text = "Programmer";
+            this.tabUdpServer.BackColor = System.Drawing.SystemColors.Control;
+            this.tabUdpServer.Controls.Add(this.tabUdpSvr_butDisconnect);
+            this.tabUdpServer.Controls.Add(this.label96);
+            this.tabUdpServer.Controls.Add(this.tabUdpSvr_lbClientList);
+            this.tabUdpServer.Controls.Add(this.tabUdpServer_butClear);
+            this.tabUdpServer.Controls.Add(this.tabUdpServer_butClose);
+            this.tabUdpServer.Controls.Add(this.tabUdpServer_tbLog);
+            this.tabUdpServer.Controls.Add(this.label95);
+            this.tabUdpServer.Controls.Add(this.tabUdpServer_tbPort);
+            this.tabUdpServer.Controls.Add(this.tabUdpServer_butOpen);
+            this.tabUdpServer.Controls.Add(this.tabUdpServer_splitContainer);
+            this.tabUdpServer.Location = new System.Drawing.Point(4, 23);
+            this.tabUdpServer.Name = "tabUdpServer";
+            this.tabUdpServer.Padding = new System.Windows.Forms.Padding(3);
+            this.tabUdpServer.Size = new System.Drawing.Size(897, 497);
+            this.tabUdpServer.TabIndex = 8;
+            this.tabUdpServer.Text = "UDP Server";
             // 
-            // label51
+            // tabUdpSvr_butDisconnect
             // 
-            this.label51.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.label51.AutoSize = true;
-            this.label51.Location = new System.Drawing.Point(602, 10);
-            this.label51.Name = "label51";
-            this.label51.Size = new System.Drawing.Size(71, 14);
-            this.label51.TabIndex = 16;
-            this.label51.Text = "Program SPI";
+            this.tabUdpSvr_butDisconnect.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.tabUdpSvr_butDisconnect.Location = new System.Drawing.Point(34, 470);
+            this.tabUdpSvr_butDisconnect.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpSvr_butDisconnect.Name = "tabUdpSvr_butDisconnect";
+            this.tabUdpSvr_butDisconnect.Size = new System.Drawing.Size(122, 24);
+            this.tabUdpSvr_butDisconnect.TabIndex = 142;
+            this.tabUdpSvr_butDisconnect.Text = "Clear selected";
+            this.tabUdpSvr_butDisconnect.UseVisualStyleBackColor = true;
             // 
-            // tabProg_tbSpiFile
+            // label96
             // 
-            this.tabProg_tbSpiFile.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.tabProg_tbSpiFile.Location = new System.Drawing.Point(605, 27);
-            this.tabProg_tbSpiFile.Name = "tabProg_tbSpiFile";
-            this.tabProg_tbSpiFile.Size = new System.Drawing.Size(134, 21);
-            this.tabProg_tbSpiFile.TabIndex = 15;
+            this.label96.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.label96.AutoSize = true;
+            this.label96.Location = new System.Drawing.Point(6, 329);
+            this.label96.Name = "label96";
+            this.label96.Size = new System.Drawing.Size(58, 14);
+            this.label96.TabIndex = 140;
+            this.label96.Text = "Client List";
             // 
-            // tabProg_butSpiBrowse
+            // tabUdpSvr_lbClientList
             // 
-            this.tabProg_butSpiBrowse.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.tabProg_butSpiBrowse.Location = new System.Drawing.Point(605, 54);
-            this.tabProg_butSpiBrowse.Name = "tabProg_butSpiBrowse";
-            this.tabProg_butSpiBrowse.Size = new System.Drawing.Size(75, 23);
-            this.tabProg_butSpiBrowse.TabIndex = 14;
-            this.tabProg_butSpiBrowse.Text = "Browse";
-            this.tabProg_butSpiBrowse.UseVisualStyleBackColor = true;
+            this.tabUdpSvr_lbClientList.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.tabUdpSvr_lbClientList.EmptyText = "No active connections.";
+            this.tabUdpSvr_lbClientList.FormattingEnabled = true;
+            this.tabUdpSvr_lbClientList.ItemHeight = 14;
+            this.tabUdpSvr_lbClientList.Location = new System.Drawing.Point(7, 350);
+            this.tabUdpSvr_lbClientList.Name = "tabUdpSvr_lbClientList";
+            this.tabUdpSvr_lbClientList.Size = new System.Drawing.Size(149, 116);
+            this.tabUdpSvr_lbClientList.TabIndex = 141;
             // 
-            // tabProg_ButClearLog
+            // tabUdpServer_butClear
             // 
-            this.tabProg_ButClearLog.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.tabProg_ButClearLog.Location = new System.Drawing.Point(605, 468);
-            this.tabProg_ButClearLog.Name = "tabProg_ButClearLog";
-            this.tabProg_ButClearLog.Size = new System.Drawing.Size(75, 23);
-            this.tabProg_ButClearLog.TabIndex = 10;
-            this.tabProg_ButClearLog.Text = "Clear";
-            this.tabProg_ButClearLog.UseVisualStyleBackColor = true;
+            this.tabUdpServer_butClear.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.tabUdpServer_butClear.Location = new System.Drawing.Point(110, 268);
+            this.tabUdpServer_butClear.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butClear.Name = "tabUdpServer_butClear";
+            this.tabUdpServer_butClear.Size = new System.Drawing.Size(46, 24);
+            this.tabUdpServer_butClear.TabIndex = 139;
+            this.tabUdpServer_butClear.Text = "Clear";
+            this.tabUdpServer_butClear.UseVisualStyleBackColor = true;
             // 
-            // tabProg_butSpiStop
+            // tabUdpServer_butClose
             // 
-            this.tabProg_butSpiStop.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.tabProg_butSpiStop.Enabled = false;
-            this.tabProg_butSpiStop.Location = new System.Drawing.Point(686, 468);
-            this.tabProg_butSpiStop.Name = "tabProg_butSpiStop";
-            this.tabProg_butSpiStop.Size = new System.Drawing.Size(75, 23);
-            this.tabProg_butSpiStop.TabIndex = 9;
-            this.tabProg_butSpiStop.Text = "Stop";
-            this.tabProg_butSpiStop.UseVisualStyleBackColor = true;
+            this.tabUdpServer_butClose.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.tabUdpServer_butClose.Enabled = false;
+            this.tabUdpServer_butClose.Location = new System.Drawing.Point(57, 268);
+            this.tabUdpServer_butClose.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butClose.Name = "tabUdpServer_butClose";
+            this.tabUdpServer_butClose.Size = new System.Drawing.Size(46, 24);
+            this.tabUdpServer_butClose.TabIndex = 138;
+            this.tabUdpServer_butClose.Text = "Close";
+            this.tabUdpServer_butClose.UseVisualStyleBackColor = true;
             // 
-            // prog_Log_TB
+            // tabUdpServer_tbLog
             // 
-            this.prog_Log_TB.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            this.tabUdpServer_tbLog.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
-            this.prog_Log_TB.BackColor = System.Drawing.SystemColors.Window;
-            this.prog_Log_TB.Font = new System.Drawing.Font("Consolas", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.prog_Log_TB.Location = new System.Drawing.Point(4, 7);
-            this.prog_Log_TB.Name = "prog_Log_TB";
-            this.prog_Log_TB.ReadOnly = true;
-            this.prog_Log_TB.Size = new System.Drawing.Size(592, 490);
-            this.prog_Log_TB.TabIndex = 1;
-            this.prog_Log_TB.Text = "";
+            this.tabUdpServer_tbLog.BackColor = System.Drawing.SystemColors.Window;
+            this.tabUdpServer_tbLog.Font = new System.Drawing.Font("Lucida Console", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tabUdpServer_tbLog.Location = new System.Drawing.Point(0, 0);
+            this.tabUdpServer_tbLog.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbLog.Name = "tabUdpServer_tbLog";
+            this.tabUdpServer_tbLog.ReadOnly = true;
+            this.tabUdpServer_tbLog.Size = new System.Drawing.Size(894, 261);
+            this.tabUdpServer_tbLog.TabIndex = 137;
+            this.tabUdpServer_tbLog.Text = "";
             // 
-            // tabProg_butSpiStart
+            // label95
             // 
-            this.tabProg_butSpiStart.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.tabProg_butSpiStart.Location = new System.Drawing.Point(759, 27);
-            this.tabProg_butSpiStart.Name = "tabProg_butSpiStart";
-            this.tabProg_butSpiStart.Size = new System.Drawing.Size(127, 23);
-            this.tabProg_butSpiStart.TabIndex = 0;
-            this.tabProg_butSpiStart.Text = "Program SPI";
-            this.tabProg_butSpiStart.UseVisualStyleBackColor = true;
+            this.label95.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.label95.AutoSize = true;
+            this.label95.Location = new System.Drawing.Point(5, 301);
+            this.label95.Name = "label95";
+            this.label95.Size = new System.Drawing.Size(29, 14);
+            this.label95.TabIndex = 136;
+            this.label95.Text = "Port";
+            // 
+            // tabUdpServer_tbPort
+            // 
+            this.tabUdpServer_tbPort.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.tabUdpServer_tbPort.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbPort.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbPort.Location = new System.Drawing.Point(40, 298);
+            this.tabUdpServer_tbPort.MaxLength = 5;
+            this.tabUdpServer_tbPort.Name = "tabUdpServer_tbPort";
+            this.tabUdpServer_tbPort.Size = new System.Drawing.Size(49, 21);
+            this.tabUdpServer_tbPort.TabIndex = 135;
+            this.tabUdpServer_tbPort.Text = "580";
+            // 
+            // tabUdpServer_butOpen
+            // 
+            this.tabUdpServer_butOpen.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.tabUdpServer_butOpen.Location = new System.Drawing.Point(2, 268);
+            this.tabUdpServer_butOpen.Name = "tabUdpServer_butOpen";
+            this.tabUdpServer_butOpen.Size = new System.Drawing.Size(46, 24);
+            this.tabUdpServer_butOpen.TabIndex = 134;
+            this.tabUdpServer_butOpen.Text = "Open";
+            this.tabUdpServer_butOpen.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_splitContainer
+            // 
+            this.tabUdpServer_splitContainer.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_splitContainer.IsSplitterFixed = true;
+            this.tabUdpServer_splitContainer.Location = new System.Drawing.Point(162, 262);
+            this.tabUdpServer_splitContainer.Name = "tabUdpServer_splitContainer";
+            // 
+            // tabUdpServer_splitContainer.Panel1
+            // 
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_butSend1);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbLFSend8);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbLFSend7);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbLFSend6);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbLFSend5);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbLFSend4);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbLFSend3);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbLFSend2);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbLFSend1);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.label97);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbHexSend8);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbHexSend7);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbHexSend6);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbHexSend5);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbHexSend4);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbHexSend3);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbHexSend2);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_cbHexSend1);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.label98);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_tbSend1);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_tbSend6);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.label99);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_butSend7);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_butSend6);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.label100);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_tbSend7);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_butSend2);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_tbSend5);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.label101);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_butSend8);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_tbSend2);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_butSend5);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.label102);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_tbSend8);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_butSend3);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_tbSend4);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.label103);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.label104);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_tbSend3);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.tabUdpServer_butSend4);
+            this.tabUdpServer_splitContainer.Panel1.Controls.Add(this.label105);
+            // 
+            // tabUdpServer_splitContainer.Panel2
+            // 
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_butSend9);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.label106);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbLFSend16);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbLFSend15);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbHexSend16);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbLFSend14);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_tbSend9);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbLFSend13);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbHexSend15);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbLFSend12);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbLFSend11);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbHexSend14);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbLFSend10);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.label107);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbLFSend9);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbHexSend13);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_butSend10);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbHexSend12);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_tbSend16);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbHexSend11);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_tbSend10);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbHexSend10);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.label108);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_cbHexSend9);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_butSend11);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_butSend16);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_tbSend11);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.label109);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.label110);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_tbSend15);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_butSend12);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.label111);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_tbSend12);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_butSend15);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_butSend13);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.label112);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.label113);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_tbSend14);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_tbSend13);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.label114);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.label115);
+            this.tabUdpServer_splitContainer.Panel2.Controls.Add(this.tabUdpServer_butSend14);
+            this.tabUdpServer_splitContainer.Size = new System.Drawing.Size(732, 235);
+            this.tabUdpServer_splitContainer.SplitterDistance = 366;
+            this.tabUdpServer_splitContainer.TabIndex = 131;
+            // 
+            // tabUdpServer_butSend1
+            // 
+            this.tabUdpServer_butSend1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend1.Location = new System.Drawing.Point(310, 13);
+            this.tabUdpServer_butSend1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend1.Name = "tabUdpServer_butSend1";
+            this.tabUdpServer_butSend1.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend1.TabIndex = 232;
+            this.tabUdpServer_butSend1.Text = "Send";
+            this.tabUdpServer_butSend1.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend8
+            // 
+            this.tabUdpServer_cbLFSend8.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend8.AutoSize = true;
+            this.tabUdpServer_cbLFSend8.Location = new System.Drawing.Point(274, 214);
+            this.tabUdpServer_cbLFSend8.Name = "tabUdpServer_cbLFSend8";
+            this.tabUdpServer_cbLFSend8.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend8.TabIndex = 231;
+            this.tabUdpServer_cbLFSend8.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend7
+            // 
+            this.tabUdpServer_cbLFSend7.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend7.AutoSize = true;
+            this.tabUdpServer_cbLFSend7.Location = new System.Drawing.Point(274, 186);
+            this.tabUdpServer_cbLFSend7.Name = "tabUdpServer_cbLFSend7";
+            this.tabUdpServer_cbLFSend7.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend7.TabIndex = 230;
+            this.tabUdpServer_cbLFSend7.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend6
+            // 
+            this.tabUdpServer_cbLFSend6.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend6.AutoSize = true;
+            this.tabUdpServer_cbLFSend6.Location = new System.Drawing.Point(274, 158);
+            this.tabUdpServer_cbLFSend6.Name = "tabUdpServer_cbLFSend6";
+            this.tabUdpServer_cbLFSend6.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend6.TabIndex = 229;
+            this.tabUdpServer_cbLFSend6.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend5
+            // 
+            this.tabUdpServer_cbLFSend5.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend5.AutoSize = true;
+            this.tabUdpServer_cbLFSend5.Location = new System.Drawing.Point(274, 130);
+            this.tabUdpServer_cbLFSend5.Name = "tabUdpServer_cbLFSend5";
+            this.tabUdpServer_cbLFSend5.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend5.TabIndex = 228;
+            this.tabUdpServer_cbLFSend5.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend4
+            // 
+            this.tabUdpServer_cbLFSend4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend4.AutoSize = true;
+            this.tabUdpServer_cbLFSend4.Location = new System.Drawing.Point(274, 102);
+            this.tabUdpServer_cbLFSend4.Name = "tabUdpServer_cbLFSend4";
+            this.tabUdpServer_cbLFSend4.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend4.TabIndex = 227;
+            this.tabUdpServer_cbLFSend4.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend3
+            // 
+            this.tabUdpServer_cbLFSend3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend3.AutoSize = true;
+            this.tabUdpServer_cbLFSend3.Location = new System.Drawing.Point(274, 74);
+            this.tabUdpServer_cbLFSend3.Name = "tabUdpServer_cbLFSend3";
+            this.tabUdpServer_cbLFSend3.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend3.TabIndex = 226;
+            this.tabUdpServer_cbLFSend3.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend2
+            // 
+            this.tabUdpServer_cbLFSend2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend2.AutoSize = true;
+            this.tabUdpServer_cbLFSend2.Location = new System.Drawing.Point(274, 46);
+            this.tabUdpServer_cbLFSend2.Name = "tabUdpServer_cbLFSend2";
+            this.tabUdpServer_cbLFSend2.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend2.TabIndex = 225;
+            this.tabUdpServer_cbLFSend2.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend1
+            // 
+            this.tabUdpServer_cbLFSend1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend1.AutoSize = true;
+            this.tabUdpServer_cbLFSend1.Location = new System.Drawing.Point(274, 18);
+            this.tabUdpServer_cbLFSend1.Name = "tabUdpServer_cbLFSend1";
+            this.tabUdpServer_cbLFSend1.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend1.TabIndex = 224;
+            this.tabUdpServer_cbLFSend1.UseVisualStyleBackColor = true;
+            // 
+            // label97
+            // 
+            this.label97.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.label97.AutoSize = true;
+            this.label97.Location = new System.Drawing.Point(270, 3);
+            this.label97.Name = "label97";
+            this.label97.Size = new System.Drawing.Size(43, 14);
+            this.label97.TabIndex = 133;
+            this.label97.Text = "LF HEX";
+            // 
+            // tabUdpServer_cbHexSend8
+            // 
+            this.tabUdpServer_cbHexSend8.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend8.AutoSize = true;
+            this.tabUdpServer_cbHexSend8.Location = new System.Drawing.Point(292, 214);
+            this.tabUdpServer_cbHexSend8.Name = "tabUdpServer_cbHexSend8";
+            this.tabUdpServer_cbHexSend8.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend8.TabIndex = 222;
+            this.tabUdpServer_cbHexSend8.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend7
+            // 
+            this.tabUdpServer_cbHexSend7.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend7.AutoSize = true;
+            this.tabUdpServer_cbHexSend7.Location = new System.Drawing.Point(292, 186);
+            this.tabUdpServer_cbHexSend7.Name = "tabUdpServer_cbHexSend7";
+            this.tabUdpServer_cbHexSend7.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend7.TabIndex = 219;
+            this.tabUdpServer_cbHexSend7.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend6
+            // 
+            this.tabUdpServer_cbHexSend6.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend6.AutoSize = true;
+            this.tabUdpServer_cbHexSend6.Location = new System.Drawing.Point(292, 158);
+            this.tabUdpServer_cbHexSend6.Name = "tabUdpServer_cbHexSend6";
+            this.tabUdpServer_cbHexSend6.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend6.TabIndex = 216;
+            this.tabUdpServer_cbHexSend6.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend5
+            // 
+            this.tabUdpServer_cbHexSend5.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend5.AutoSize = true;
+            this.tabUdpServer_cbHexSend5.Location = new System.Drawing.Point(292, 130);
+            this.tabUdpServer_cbHexSend5.Name = "tabUdpServer_cbHexSend5";
+            this.tabUdpServer_cbHexSend5.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend5.TabIndex = 213;
+            this.tabUdpServer_cbHexSend5.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend4
+            // 
+            this.tabUdpServer_cbHexSend4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend4.AutoSize = true;
+            this.tabUdpServer_cbHexSend4.Location = new System.Drawing.Point(292, 102);
+            this.tabUdpServer_cbHexSend4.Name = "tabUdpServer_cbHexSend4";
+            this.tabUdpServer_cbHexSend4.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend4.TabIndex = 210;
+            this.tabUdpServer_cbHexSend4.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend3
+            // 
+            this.tabUdpServer_cbHexSend3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend3.AutoSize = true;
+            this.tabUdpServer_cbHexSend3.Location = new System.Drawing.Point(292, 74);
+            this.tabUdpServer_cbHexSend3.Name = "tabUdpServer_cbHexSend3";
+            this.tabUdpServer_cbHexSend3.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend3.TabIndex = 207;
+            this.tabUdpServer_cbHexSend3.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend2
+            // 
+            this.tabUdpServer_cbHexSend2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend2.AutoSize = true;
+            this.tabUdpServer_cbHexSend2.Location = new System.Drawing.Point(292, 46);
+            this.tabUdpServer_cbHexSend2.Name = "tabUdpServer_cbHexSend2";
+            this.tabUdpServer_cbHexSend2.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend2.TabIndex = 204;
+            this.tabUdpServer_cbHexSend2.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend1
+            // 
+            this.tabUdpServer_cbHexSend1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend1.AutoSize = true;
+            this.tabUdpServer_cbHexSend1.Location = new System.Drawing.Point(292, 18);
+            this.tabUdpServer_cbHexSend1.Name = "tabUdpServer_cbHexSend1";
+            this.tabUdpServer_cbHexSend1.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend1.TabIndex = 201;
+            this.tabUdpServer_cbHexSend1.UseVisualStyleBackColor = true;
+            // 
+            // label98
+            // 
+            this.label98.AutoSize = true;
+            this.label98.Location = new System.Drawing.Point(3, 213);
+            this.label98.Name = "label98";
+            this.label98.Size = new System.Drawing.Size(19, 14);
+            this.label98.TabIndex = 124;
+            this.label98.Text = "F8";
+            // 
+            // tabUdpServer_tbSend1
+            // 
+            this.tabUdpServer_tbSend1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend1.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend1.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend1.Location = new System.Drawing.Point(22, 14);
+            this.tabUdpServer_tbSend1.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend1.Name = "tabUdpServer_tbSend1";
+            this.tabUdpServer_tbSend1.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend1.TabIndex = 200;
+            this.tabUdpServer_tbSend1.Text = "help<lf>";
+            // 
+            // tabUdpServer_tbSend6
+            // 
+            this.tabUdpServer_tbSend6.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend6.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend6.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend6.Location = new System.Drawing.Point(22, 154);
+            this.tabUdpServer_tbSend6.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend6.Name = "tabUdpServer_tbSend6";
+            this.tabUdpServer_tbSend6.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend6.TabIndex = 215;
+            // 
+            // label99
+            // 
+            this.label99.AutoSize = true;
+            this.label99.Location = new System.Drawing.Point(3, 185);
+            this.label99.Name = "label99";
+            this.label99.Size = new System.Drawing.Size(19, 14);
+            this.label99.TabIndex = 123;
+            this.label99.Text = "F7";
+            // 
+            // tabUdpServer_butSend7
+            // 
+            this.tabUdpServer_butSend7.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend7.Location = new System.Drawing.Point(310, 181);
+            this.tabUdpServer_butSend7.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend7.Name = "tabUdpServer_butSend7";
+            this.tabUdpServer_butSend7.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend7.TabIndex = 220;
+            this.tabUdpServer_butSend7.Text = "Send";
+            this.tabUdpServer_butSend7.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_butSend6
+            // 
+            this.tabUdpServer_butSend6.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend6.Location = new System.Drawing.Point(310, 153);
+            this.tabUdpServer_butSend6.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend6.Name = "tabUdpServer_butSend6";
+            this.tabUdpServer_butSend6.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend6.TabIndex = 217;
+            this.tabUdpServer_butSend6.Text = "Send";
+            this.tabUdpServer_butSend6.UseVisualStyleBackColor = true;
+            // 
+            // label100
+            // 
+            this.label100.AutoSize = true;
+            this.label100.Location = new System.Drawing.Point(3, 157);
+            this.label100.Name = "label100";
+            this.label100.Size = new System.Drawing.Size(19, 14);
+            this.label100.TabIndex = 122;
+            this.label100.Text = "F6";
+            // 
+            // tabUdpServer_tbSend7
+            // 
+            this.tabUdpServer_tbSend7.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend7.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend7.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend7.Location = new System.Drawing.Point(22, 182);
+            this.tabUdpServer_tbSend7.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend7.Name = "tabUdpServer_tbSend7";
+            this.tabUdpServer_tbSend7.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend7.TabIndex = 218;
+            // 
+            // tabUdpServer_butSend2
+            // 
+            this.tabUdpServer_butSend2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend2.Location = new System.Drawing.Point(310, 41);
+            this.tabUdpServer_butSend2.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend2.Name = "tabUdpServer_butSend2";
+            this.tabUdpServer_butSend2.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend2.TabIndex = 205;
+            this.tabUdpServer_butSend2.Text = "Send";
+            this.tabUdpServer_butSend2.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_tbSend5
+            // 
+            this.tabUdpServer_tbSend5.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend5.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend5.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend5.Location = new System.Drawing.Point(22, 126);
+            this.tabUdpServer_tbSend5.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend5.Name = "tabUdpServer_tbSend5";
+            this.tabUdpServer_tbSend5.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend5.TabIndex = 212;
+            // 
+            // label101
+            // 
+            this.label101.AutoSize = true;
+            this.label101.Location = new System.Drawing.Point(3, 129);
+            this.label101.Name = "label101";
+            this.label101.Size = new System.Drawing.Size(19, 14);
+            this.label101.TabIndex = 121;
+            this.label101.Text = "F5";
+            // 
+            // tabUdpServer_butSend8
+            // 
+            this.tabUdpServer_butSend8.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend8.Location = new System.Drawing.Point(310, 209);
+            this.tabUdpServer_butSend8.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend8.Name = "tabUdpServer_butSend8";
+            this.tabUdpServer_butSend8.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend8.TabIndex = 223;
+            this.tabUdpServer_butSend8.Text = "Send";
+            this.tabUdpServer_butSend8.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_tbSend2
+            // 
+            this.tabUdpServer_tbSend2.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend2.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend2.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend2.Location = new System.Drawing.Point(22, 42);
+            this.tabUdpServer_tbSend2.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend2.Name = "tabUdpServer_tbSend2";
+            this.tabUdpServer_tbSend2.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend2.TabIndex = 203;
+            // 
+            // tabUdpServer_butSend5
+            // 
+            this.tabUdpServer_butSend5.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend5.Location = new System.Drawing.Point(310, 125);
+            this.tabUdpServer_butSend5.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend5.Name = "tabUdpServer_butSend5";
+            this.tabUdpServer_butSend5.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend5.TabIndex = 214;
+            this.tabUdpServer_butSend5.Text = "Send";
+            this.tabUdpServer_butSend5.UseVisualStyleBackColor = true;
+            // 
+            // label102
+            // 
+            this.label102.AutoSize = true;
+            this.label102.Location = new System.Drawing.Point(3, 101);
+            this.label102.Name = "label102";
+            this.label102.Size = new System.Drawing.Size(19, 14);
+            this.label102.TabIndex = 120;
+            this.label102.Text = "F4";
+            // 
+            // tabUdpServer_tbSend8
+            // 
+            this.tabUdpServer_tbSend8.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend8.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend8.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend8.Location = new System.Drawing.Point(22, 210);
+            this.tabUdpServer_tbSend8.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend8.Name = "tabUdpServer_tbSend8";
+            this.tabUdpServer_tbSend8.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend8.TabIndex = 221;
+            // 
+            // tabUdpServer_butSend3
+            // 
+            this.tabUdpServer_butSend3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend3.Location = new System.Drawing.Point(310, 69);
+            this.tabUdpServer_butSend3.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend3.Name = "tabUdpServer_butSend3";
+            this.tabUdpServer_butSend3.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend3.TabIndex = 208;
+            this.tabUdpServer_butSend3.Text = "Send";
+            this.tabUdpServer_butSend3.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_tbSend4
+            // 
+            this.tabUdpServer_tbSend4.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend4.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend4.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend4.Location = new System.Drawing.Point(22, 98);
+            this.tabUdpServer_tbSend4.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend4.Name = "tabUdpServer_tbSend4";
+            this.tabUdpServer_tbSend4.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend4.TabIndex = 209;
+            // 
+            // label103
+            // 
+            this.label103.AutoSize = true;
+            this.label103.Location = new System.Drawing.Point(3, 73);
+            this.label103.Name = "label103";
+            this.label103.Size = new System.Drawing.Size(19, 14);
+            this.label103.TabIndex = 119;
+            this.label103.Text = "F3";
+            // 
+            // label104
+            // 
+            this.label104.AutoSize = true;
+            this.label104.Location = new System.Drawing.Point(3, 17);
+            this.label104.Name = "label104";
+            this.label104.Size = new System.Drawing.Size(19, 14);
+            this.label104.TabIndex = 117;
+            this.label104.Text = "F1";
+            // 
+            // tabUdpServer_tbSend3
+            // 
+            this.tabUdpServer_tbSend3.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend3.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend3.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend3.Location = new System.Drawing.Point(22, 70);
+            this.tabUdpServer_tbSend3.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend3.Name = "tabUdpServer_tbSend3";
+            this.tabUdpServer_tbSend3.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend3.TabIndex = 206;
+            // 
+            // tabUdpServer_butSend4
+            // 
+            this.tabUdpServer_butSend4.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend4.Location = new System.Drawing.Point(310, 97);
+            this.tabUdpServer_butSend4.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend4.Name = "tabUdpServer_butSend4";
+            this.tabUdpServer_butSend4.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend4.TabIndex = 211;
+            this.tabUdpServer_butSend4.Text = "Send";
+            this.tabUdpServer_butSend4.UseVisualStyleBackColor = true;
+            // 
+            // label105
+            // 
+            this.label105.AutoSize = true;
+            this.label105.Location = new System.Drawing.Point(3, 45);
+            this.label105.Name = "label105";
+            this.label105.Size = new System.Drawing.Size(19, 14);
+            this.label105.TabIndex = 118;
+            this.label105.Text = "F2";
+            // 
+            // tabUdpServer_butSend9
+            // 
+            this.tabUdpServer_butSend9.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend9.Location = new System.Drawing.Point(310, 13);
+            this.tabUdpServer_butSend9.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend9.Name = "tabUdpServer_butSend9";
+            this.tabUdpServer_butSend9.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend9.TabIndex = 248;
+            this.tabUdpServer_butSend9.Text = "Send";
+            this.tabUdpServer_butSend9.UseVisualStyleBackColor = true;
+            // 
+            // label106
+            // 
+            this.label106.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.label106.AutoSize = true;
+            this.label106.Location = new System.Drawing.Point(271, 3);
+            this.label106.Name = "label106";
+            this.label106.Size = new System.Drawing.Size(43, 14);
+            this.label106.TabIndex = 233;
+            this.label106.Text = "LF HEX";
+            // 
+            // tabUdpServer_cbLFSend16
+            // 
+            this.tabUdpServer_cbLFSend16.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend16.AutoSize = true;
+            this.tabUdpServer_cbLFSend16.Location = new System.Drawing.Point(274, 214);
+            this.tabUdpServer_cbLFSend16.Name = "tabUdpServer_cbLFSend16";
+            this.tabUdpServer_cbLFSend16.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend16.TabIndex = 240;
+            this.tabUdpServer_cbLFSend16.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend15
+            // 
+            this.tabUdpServer_cbLFSend15.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend15.AutoSize = true;
+            this.tabUdpServer_cbLFSend15.Location = new System.Drawing.Point(274, 186);
+            this.tabUdpServer_cbLFSend15.Name = "tabUdpServer_cbLFSend15";
+            this.tabUdpServer_cbLFSend15.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend15.TabIndex = 239;
+            this.tabUdpServer_cbLFSend15.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend16
+            // 
+            this.tabUdpServer_cbHexSend16.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend16.AutoSize = true;
+            this.tabUdpServer_cbHexSend16.Location = new System.Drawing.Point(292, 214);
+            this.tabUdpServer_cbHexSend16.Name = "tabUdpServer_cbHexSend16";
+            this.tabUdpServer_cbHexSend16.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend16.TabIndex = 246;
+            this.tabUdpServer_cbHexSend16.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend14
+            // 
+            this.tabUdpServer_cbLFSend14.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend14.AutoSize = true;
+            this.tabUdpServer_cbLFSend14.Location = new System.Drawing.Point(274, 158);
+            this.tabUdpServer_cbLFSend14.Name = "tabUdpServer_cbLFSend14";
+            this.tabUdpServer_cbLFSend14.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend14.TabIndex = 238;
+            this.tabUdpServer_cbLFSend14.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_tbSend9
+            // 
+            this.tabUdpServer_tbSend9.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend9.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend9.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend9.Location = new System.Drawing.Point(22, 14);
+            this.tabUdpServer_tbSend9.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend9.Name = "tabUdpServer_tbSend9";
+            this.tabUdpServer_tbSend9.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend9.TabIndex = 224;
+            // 
+            // tabUdpServer_cbLFSend13
+            // 
+            this.tabUdpServer_cbLFSend13.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend13.AutoSize = true;
+            this.tabUdpServer_cbLFSend13.Location = new System.Drawing.Point(274, 130);
+            this.tabUdpServer_cbLFSend13.Name = "tabUdpServer_cbLFSend13";
+            this.tabUdpServer_cbLFSend13.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend13.TabIndex = 237;
+            this.tabUdpServer_cbLFSend13.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend15
+            // 
+            this.tabUdpServer_cbHexSend15.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend15.AutoSize = true;
+            this.tabUdpServer_cbHexSend15.Location = new System.Drawing.Point(292, 186);
+            this.tabUdpServer_cbHexSend15.Name = "tabUdpServer_cbHexSend15";
+            this.tabUdpServer_cbHexSend15.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend15.TabIndex = 243;
+            this.tabUdpServer_cbHexSend15.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend12
+            // 
+            this.tabUdpServer_cbLFSend12.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend12.AutoSize = true;
+            this.tabUdpServer_cbLFSend12.Location = new System.Drawing.Point(274, 102);
+            this.tabUdpServer_cbLFSend12.Name = "tabUdpServer_cbLFSend12";
+            this.tabUdpServer_cbLFSend12.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend12.TabIndex = 236;
+            this.tabUdpServer_cbLFSend12.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend11
+            // 
+            this.tabUdpServer_cbLFSend11.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend11.AutoSize = true;
+            this.tabUdpServer_cbLFSend11.Location = new System.Drawing.Point(274, 74);
+            this.tabUdpServer_cbLFSend11.Name = "tabUdpServer_cbLFSend11";
+            this.tabUdpServer_cbLFSend11.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend11.TabIndex = 235;
+            this.tabUdpServer_cbLFSend11.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend14
+            // 
+            this.tabUdpServer_cbHexSend14.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend14.AutoSize = true;
+            this.tabUdpServer_cbHexSend14.Location = new System.Drawing.Point(292, 158);
+            this.tabUdpServer_cbHexSend14.Name = "tabUdpServer_cbHexSend14";
+            this.tabUdpServer_cbHexSend14.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend14.TabIndex = 240;
+            this.tabUdpServer_cbHexSend14.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbLFSend10
+            // 
+            this.tabUdpServer_cbLFSend10.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend10.AutoSize = true;
+            this.tabUdpServer_cbLFSend10.Location = new System.Drawing.Point(274, 46);
+            this.tabUdpServer_cbLFSend10.Name = "tabUdpServer_cbLFSend10";
+            this.tabUdpServer_cbLFSend10.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend10.TabIndex = 234;
+            this.tabUdpServer_cbLFSend10.UseVisualStyleBackColor = true;
+            // 
+            // label107
+            // 
+            this.label107.AutoSize = true;
+            this.label107.Location = new System.Drawing.Point(3, 17);
+            this.label107.Name = "label107";
+            this.label107.Size = new System.Drawing.Size(19, 14);
+            this.label107.TabIndex = 76;
+            this.label107.Text = "F1";
+            // 
+            // tabUdpServer_cbLFSend9
+            // 
+            this.tabUdpServer_cbLFSend9.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbLFSend9.AutoSize = true;
+            this.tabUdpServer_cbLFSend9.Location = new System.Drawing.Point(274, 18);
+            this.tabUdpServer_cbLFSend9.Name = "tabUdpServer_cbLFSend9";
+            this.tabUdpServer_cbLFSend9.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbLFSend9.TabIndex = 233;
+            this.tabUdpServer_cbLFSend9.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend13
+            // 
+            this.tabUdpServer_cbHexSend13.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend13.AutoSize = true;
+            this.tabUdpServer_cbHexSend13.Location = new System.Drawing.Point(292, 130);
+            this.tabUdpServer_cbHexSend13.Name = "tabUdpServer_cbHexSend13";
+            this.tabUdpServer_cbHexSend13.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend13.TabIndex = 237;
+            this.tabUdpServer_cbHexSend13.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_butSend10
+            // 
+            this.tabUdpServer_butSend10.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend10.Location = new System.Drawing.Point(310, 41);
+            this.tabUdpServer_butSend10.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend10.Name = "tabUdpServer_butSend10";
+            this.tabUdpServer_butSend10.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend10.TabIndex = 229;
+            this.tabUdpServer_butSend10.Text = "Send";
+            this.tabUdpServer_butSend10.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_cbHexSend12
+            // 
+            this.tabUdpServer_cbHexSend12.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend12.AutoSize = true;
+            this.tabUdpServer_cbHexSend12.Location = new System.Drawing.Point(292, 102);
+            this.tabUdpServer_cbHexSend12.Name = "tabUdpServer_cbHexSend12";
+            this.tabUdpServer_cbHexSend12.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend12.TabIndex = 234;
+            this.tabUdpServer_cbHexSend12.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_tbSend16
+            // 
+            this.tabUdpServer_tbSend16.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend16.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend16.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend16.Location = new System.Drawing.Point(22, 210);
+            this.tabUdpServer_tbSend16.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend16.Name = "tabUdpServer_tbSend16";
+            this.tabUdpServer_tbSend16.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend16.TabIndex = 245;
+            // 
+            // tabUdpServer_cbHexSend11
+            // 
+            this.tabUdpServer_cbHexSend11.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend11.AutoSize = true;
+            this.tabUdpServer_cbHexSend11.Location = new System.Drawing.Point(292, 74);
+            this.tabUdpServer_cbHexSend11.Name = "tabUdpServer_cbHexSend11";
+            this.tabUdpServer_cbHexSend11.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend11.TabIndex = 231;
+            this.tabUdpServer_cbHexSend11.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_tbSend10
+            // 
+            this.tabUdpServer_tbSend10.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend10.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend10.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend10.Location = new System.Drawing.Point(22, 42);
+            this.tabUdpServer_tbSend10.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend10.Name = "tabUdpServer_tbSend10";
+            this.tabUdpServer_tbSend10.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend10.TabIndex = 227;
+            // 
+            // tabUdpServer_cbHexSend10
+            // 
+            this.tabUdpServer_cbHexSend10.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend10.AutoSize = true;
+            this.tabUdpServer_cbHexSend10.Location = new System.Drawing.Point(292, 46);
+            this.tabUdpServer_cbHexSend10.Name = "tabUdpServer_cbHexSend10";
+            this.tabUdpServer_cbHexSend10.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend10.TabIndex = 228;
+            this.tabUdpServer_cbHexSend10.UseVisualStyleBackColor = true;
+            // 
+            // label108
+            // 
+            this.label108.AutoSize = true;
+            this.label108.Location = new System.Drawing.Point(3, 45);
+            this.label108.Name = "label108";
+            this.label108.Size = new System.Drawing.Size(19, 14);
+            this.label108.TabIndex = 77;
+            this.label108.Text = "F2";
+            // 
+            // tabUdpServer_cbHexSend9
+            // 
+            this.tabUdpServer_cbHexSend9.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_cbHexSend9.AutoSize = true;
+            this.tabUdpServer_cbHexSend9.Location = new System.Drawing.Point(292, 18);
+            this.tabUdpServer_cbHexSend9.Name = "tabUdpServer_cbHexSend9";
+            this.tabUdpServer_cbHexSend9.Size = new System.Drawing.Size(15, 14);
+            this.tabUdpServer_cbHexSend9.TabIndex = 225;
+            this.tabUdpServer_cbHexSend9.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_butSend11
+            // 
+            this.tabUdpServer_butSend11.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend11.Location = new System.Drawing.Point(310, 69);
+            this.tabUdpServer_butSend11.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend11.Name = "tabUdpServer_butSend11";
+            this.tabUdpServer_butSend11.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend11.TabIndex = 232;
+            this.tabUdpServer_butSend11.Text = "Send";
+            this.tabUdpServer_butSend11.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_butSend16
+            // 
+            this.tabUdpServer_butSend16.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend16.Location = new System.Drawing.Point(310, 209);
+            this.tabUdpServer_butSend16.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend16.Name = "tabUdpServer_butSend16";
+            this.tabUdpServer_butSend16.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend16.TabIndex = 247;
+            this.tabUdpServer_butSend16.Text = "Send";
+            this.tabUdpServer_butSend16.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_tbSend11
+            // 
+            this.tabUdpServer_tbSend11.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend11.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend11.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend11.Location = new System.Drawing.Point(22, 70);
+            this.tabUdpServer_tbSend11.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend11.Name = "tabUdpServer_tbSend11";
+            this.tabUdpServer_tbSend11.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend11.TabIndex = 230;
+            // 
+            // label109
+            // 
+            this.label109.AutoSize = true;
+            this.label109.Location = new System.Drawing.Point(3, 73);
+            this.label109.Name = "label109";
+            this.label109.Size = new System.Drawing.Size(19, 14);
+            this.label109.TabIndex = 78;
+            this.label109.Text = "F3";
+            // 
+            // label110
+            // 
+            this.label110.AutoSize = true;
+            this.label110.Location = new System.Drawing.Point(1, 1);
+            this.label110.Name = "label110";
+            this.label110.Size = new System.Drawing.Size(39, 14);
+            this.label110.TabIndex = 87;
+            this.label110.Text = "Shift+";
+            // 
+            // tabUdpServer_tbSend15
+            // 
+            this.tabUdpServer_tbSend15.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend15.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend15.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend15.Location = new System.Drawing.Point(22, 182);
+            this.tabUdpServer_tbSend15.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend15.Name = "tabUdpServer_tbSend15";
+            this.tabUdpServer_tbSend15.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend15.TabIndex = 242;
+            // 
+            // tabUdpServer_butSend12
+            // 
+            this.tabUdpServer_butSend12.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend12.Location = new System.Drawing.Point(310, 97);
+            this.tabUdpServer_butSend12.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend12.Name = "tabUdpServer_butSend12";
+            this.tabUdpServer_butSend12.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend12.TabIndex = 235;
+            this.tabUdpServer_butSend12.Text = "Send";
+            this.tabUdpServer_butSend12.UseVisualStyleBackColor = true;
+            // 
+            // label111
+            // 
+            this.label111.AutoSize = true;
+            this.label111.Location = new System.Drawing.Point(3, 101);
+            this.label111.Name = "label111";
+            this.label111.Size = new System.Drawing.Size(19, 14);
+            this.label111.TabIndex = 79;
+            this.label111.Text = "F4";
+            // 
+            // tabUdpServer_tbSend12
+            // 
+            this.tabUdpServer_tbSend12.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend12.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend12.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend12.Location = new System.Drawing.Point(22, 98);
+            this.tabUdpServer_tbSend12.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend12.Name = "tabUdpServer_tbSend12";
+            this.tabUdpServer_tbSend12.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend12.TabIndex = 233;
+            // 
+            // tabUdpServer_butSend15
+            // 
+            this.tabUdpServer_butSend15.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend15.Location = new System.Drawing.Point(310, 181);
+            this.tabUdpServer_butSend15.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend15.Name = "tabUdpServer_butSend15";
+            this.tabUdpServer_butSend15.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend15.TabIndex = 244;
+            this.tabUdpServer_butSend15.Text = "Send";
+            this.tabUdpServer_butSend15.UseVisualStyleBackColor = true;
+            // 
+            // tabUdpServer_butSend13
+            // 
+            this.tabUdpServer_butSend13.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend13.Location = new System.Drawing.Point(310, 125);
+            this.tabUdpServer_butSend13.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend13.Name = "tabUdpServer_butSend13";
+            this.tabUdpServer_butSend13.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend13.TabIndex = 238;
+            this.tabUdpServer_butSend13.Text = "Send";
+            this.tabUdpServer_butSend13.UseVisualStyleBackColor = true;
+            // 
+            // label112
+            // 
+            this.label112.AutoSize = true;
+            this.label112.Location = new System.Drawing.Point(3, 129);
+            this.label112.Name = "label112";
+            this.label112.Size = new System.Drawing.Size(19, 14);
+            this.label112.TabIndex = 80;
+            this.label112.Text = "F5";
+            // 
+            // label113
+            // 
+            this.label113.AutoSize = true;
+            this.label113.Location = new System.Drawing.Point(3, 213);
+            this.label113.Name = "label113";
+            this.label113.Size = new System.Drawing.Size(19, 14);
+            this.label113.TabIndex = 83;
+            this.label113.Text = "F8";
+            // 
+            // tabUdpServer_tbSend14
+            // 
+            this.tabUdpServer_tbSend14.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend14.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend14.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend14.Location = new System.Drawing.Point(22, 154);
+            this.tabUdpServer_tbSend14.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend14.Name = "tabUdpServer_tbSend14";
+            this.tabUdpServer_tbSend14.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend14.TabIndex = 239;
+            // 
+            // tabUdpServer_tbSend13
+            // 
+            this.tabUdpServer_tbSend13.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_tbSend13.AutoCompleteMode = System.Windows.Forms.AutoCompleteMode.Suggest;
+            this.tabUdpServer_tbSend13.AutoCompleteSource = System.Windows.Forms.AutoCompleteSource.RecentlyUsedList;
+            this.tabUdpServer_tbSend13.Location = new System.Drawing.Point(22, 126);
+            this.tabUdpServer_tbSend13.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_tbSend13.Name = "tabUdpServer_tbSend13";
+            this.tabUdpServer_tbSend13.Size = new System.Drawing.Size(246, 21);
+            this.tabUdpServer_tbSend13.TabIndex = 236;
+            // 
+            // label114
+            // 
+            this.label114.AutoSize = true;
+            this.label114.Location = new System.Drawing.Point(3, 157);
+            this.label114.Name = "label114";
+            this.label114.Size = new System.Drawing.Size(19, 14);
+            this.label114.TabIndex = 81;
+            this.label114.Text = "F6";
+            // 
+            // label115
+            // 
+            this.label115.AutoSize = true;
+            this.label115.Location = new System.Drawing.Point(3, 185);
+            this.label115.Name = "label115";
+            this.label115.Size = new System.Drawing.Size(19, 14);
+            this.label115.TabIndex = 82;
+            this.label115.Text = "F7";
+            // 
+            // tabUdpServer_butSend14
+            // 
+            this.tabUdpServer_butSend14.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.tabUdpServer_butSend14.Location = new System.Drawing.Point(310, 153);
+            this.tabUdpServer_butSend14.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tabUdpServer_butSend14.Name = "tabUdpServer_butSend14";
+            this.tabUdpServer_butSend14.Size = new System.Drawing.Size(48, 23);
+            this.tabUdpServer_butSend14.TabIndex = 241;
+            this.tabUdpServer_butSend14.Text = "Send";
+            this.tabUdpServer_butSend14.UseVisualStyleBackColor = true;
             // 
             // tabUtil
             // 
@@ -5696,7 +6766,75 @@
             this.tabUdpClient_RightClick_OpenFile.Name = "tabUdpClient_RightClick_OpenFile";
             this.tabUdpClient_RightClick_OpenFile.Size = new System.Drawing.Size(196, 22);
             this.tabUdpClient_RightClick_OpenFile.Text = "Open Log File";
-            this.tabTcpClient_RightClick_OpenFile.Click += new System.EventHandler(this.openLogFileToolStripMenuItem_Click);
+            // 
+            // tabUdpServer_contextMenuStrip
+            // 
+            this.tabUdpServer_contextMenuStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.tabUdpServer_RightClick_Clear,
+            this.toolStripSeparator5,
+            this.toolStripMenuItem5,
+            this.tabUdpServer_RightClick_OpenDir,
+            this.tabUdpServer_RightClick_OpenFile});
+            this.tabUdpServer_contextMenuStrip.Name = "rightClickContextMain";
+            this.tabUdpServer_contextMenuStrip.Size = new System.Drawing.Size(197, 98);
+            // 
+            // tabUdpServer_RightClick_Clear
+            // 
+            this.tabUdpServer_RightClick_Clear.Name = "tabUdpServer_RightClick_Clear";
+            this.tabUdpServer_RightClick_Clear.Size = new System.Drawing.Size(196, 22);
+            this.tabUdpServer_RightClick_Clear.Text = "Clear";
+            // 
+            // toolStripSeparator5
+            // 
+            this.toolStripSeparator5.Name = "toolStripSeparator5";
+            this.toolStripSeparator5.Size = new System.Drawing.Size(193, 6);
+            // 
+            // toolStripMenuItem5
+            // 
+            this.toolStripMenuItem5.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.tabUdpServer_RightClick_TxtDisp_None,
+            this.tabUdpServer_RightClick_TxtDisp_Normal,
+            this.tabUdpServer_RightClick_TxtDisp_AllHexExceptNL,
+            this.tabUdpServer_RightClick_TxtDisp_AllHex});
+            this.toolStripMenuItem5.Name = "toolStripMenuItem5";
+            this.toolStripMenuItem5.Size = new System.Drawing.Size(196, 22);
+            this.toolStripMenuItem5.Text = "Text Display Type";
+            // 
+            // tabUdpServer_RightClick_TxtDisp_None
+            // 
+            this.tabUdpServer_RightClick_TxtDisp_None.Name = "tabUdpServer_RightClick_TxtDisp_None";
+            this.tabUdpServer_RightClick_TxtDisp_None.Size = new System.Drawing.Size(201, 22);
+            this.tabUdpServer_RightClick_TxtDisp_None.Text = "No Special Characters";
+            // 
+            // tabUdpServer_RightClick_TxtDisp_Normal
+            // 
+            this.tabUdpServer_RightClick_TxtDisp_Normal.Name = "tabUdpServer_RightClick_TxtDisp_Normal";
+            this.tabUdpServer_RightClick_TxtDisp_Normal.Size = new System.Drawing.Size(201, 22);
+            this.tabUdpServer_RightClick_TxtDisp_Normal.Text = "Normal";
+            // 
+            // tabUdpServer_RightClick_TxtDisp_AllHexExceptNL
+            // 
+            this.tabUdpServer_RightClick_TxtDisp_AllHexExceptNL.Name = "tabUdpServer_RightClick_TxtDisp_AllHexExceptNL";
+            this.tabUdpServer_RightClick_TxtDisp_AllHexExceptNL.Size = new System.Drawing.Size(201, 22);
+            this.tabUdpServer_RightClick_TxtDisp_AllHexExceptNL.Text = "All HEX Except \\n and \\r";
+            // 
+            // tabUdpServer_RightClick_TxtDisp_AllHex
+            // 
+            this.tabUdpServer_RightClick_TxtDisp_AllHex.Name = "tabUdpServer_RightClick_TxtDisp_AllHex";
+            this.tabUdpServer_RightClick_TxtDisp_AllHex.Size = new System.Drawing.Size(201, 22);
+            this.tabUdpServer_RightClick_TxtDisp_AllHex.Text = "All HEX";
+            // 
+            // tabUdpServer_RightClick_OpenDir
+            // 
+            this.tabUdpServer_RightClick_OpenDir.Name = "tabUdpServer_RightClick_OpenDir";
+            this.tabUdpServer_RightClick_OpenDir.Size = new System.Drawing.Size(196, 22);
+            this.tabUdpServer_RightClick_OpenDir.Text = "Open Log Containg Dir";
+            // 
+            // tabUdpServer_RightClick_OpenFile
+            // 
+            this.tabUdpServer_RightClick_OpenFile.Name = "tabUdpServer_RightClick_OpenFile";
+            this.tabUdpServer_RightClick_OpenFile.Size = new System.Drawing.Size(196, 22);
+            this.tabUdpServer_RightClick_OpenFile.Text = "Open Log File";
             // 
             // MainForm
             // 
@@ -5745,8 +6883,14 @@
             this.tabUdpClient_splitContainer.Panel2.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.tabUdpClient_splitContainer)).EndInit();
             this.tabUdpClient_splitContainer.ResumeLayout(false);
-            this.tabProgram.ResumeLayout(false);
-            this.tabProgram.PerformLayout();
+            this.tabUdpServer.ResumeLayout(false);
+            this.tabUdpServer.PerformLayout();
+            this.tabUdpServer_splitContainer.Panel1.ResumeLayout(false);
+            this.tabUdpServer_splitContainer.Panel1.PerformLayout();
+            this.tabUdpServer_splitContainer.Panel2.ResumeLayout(false);
+            this.tabUdpServer_splitContainer.Panel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.tabUdpServer_splitContainer)).EndInit();
+            this.tabUdpServer_splitContainer.ResumeLayout(false);
             this.tabUtil.ResumeLayout(false);
             this.tabUtil.PerformLayout();
             this.menuStrip1.ResumeLayout(false);
@@ -5755,6 +6899,7 @@
             this.tabTcpClient_contextMenuStrip.ResumeLayout(false);
             this.tabTcpSvr_contextMenuStrip.ResumeLayout(false);
             this.tabUdpClient_contextMenuStrip.ResumeLayout(false);
+            this.tabUdpServer_contextMenuStrip.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -5793,7 +6938,6 @@
         private System.Windows.Forms.ToolStripMenuItem helpToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem aboutToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem exitToolStripMenuItem;
-        private System.Windows.Forms.Button tabSerial_butSerialProg;
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Label label6;
@@ -5870,20 +7014,11 @@
         private System.Windows.Forms.ToolStripMenuItem openLogFileToolStripMenuItem;
         private System.Windows.Forms.CheckBox tabSerial_cbRTS;
         private System.Windows.Forms.CheckBox tabSerial_cbDTR;
-        private System.Windows.Forms.TabPage tabProgram;
-        private System.Windows.Forms.RichTextBox prog_Log_TB;
-        private System.Windows.Forms.Button tabProg_butSpiStart;
         private System.Windows.Forms.Label label34;
         private System.Windows.Forms.TextBox tabTcpClient_tbPort;
-        private System.Windows.Forms.Button tabProg_butSpiStop;
-        private System.Windows.Forms.Button tabProg_ButClearLog;
-        private System.Windows.Forms.Label label51;
-        private System.Windows.Forms.TextBox tabProg_tbSpiFile;
-        private System.Windows.Forms.Button tabProg_butSpiBrowse;
 		private System.Windows.Forms.Button tabSerial_butClose;
 		private System.Windows.Forms.Button tabSerial_butClear;
 		private System.Windows.Forms.RichTextBox tabTcpClient_tbLog;
-		private System.Windows.Forms.Button tabSerial_butCancel;
 		private System.Windows.Forms.Button tabTcp_butClose;
 		private System.Windows.Forms.Button tabTcp_butClear;
 		private System.Windows.Forms.CheckBox tabSerial_cbLFSend8;
@@ -6224,6 +7359,110 @@
         private System.Windows.Forms.ToolStripMenuItem tabUdpClient_RightClick_TxtDisp_AllHex;
         private System.Windows.Forms.ToolStripMenuItem tabUdpClient_RightClick_OpenDir;
         private System.Windows.Forms.ToolStripMenuItem tabUdpClient_RightClick_OpenFile;
+        private System.Windows.Forms.TabPage tabUdpServer;
+        private System.Windows.Forms.Button tabUdpServer_butClear;
+        private System.Windows.Forms.Button tabUdpServer_butClose;
+        private System.Windows.Forms.RichTextBox tabUdpServer_tbLog;
+        private System.Windows.Forms.Label label95;
+        private System.Windows.Forms.TextBox tabUdpServer_tbPort;
+        private System.Windows.Forms.Button tabUdpServer_butOpen;
+        private System.Windows.Forms.SplitContainer tabUdpServer_splitContainer;
+        private System.Windows.Forms.Button tabUdpServer_butSend1;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend8;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend7;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend6;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend5;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend4;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend3;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend2;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend1;
+        private System.Windows.Forms.Label label97;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend8;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend7;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend6;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend5;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend4;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend3;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend2;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend1;
+        private System.Windows.Forms.Label label98;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend1;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend6;
+        private System.Windows.Forms.Label label99;
+        private System.Windows.Forms.Button tabUdpServer_butSend7;
+        private System.Windows.Forms.Button tabUdpServer_butSend6;
+        private System.Windows.Forms.Label label100;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend7;
+        private System.Windows.Forms.Button tabUdpServer_butSend2;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend5;
+        private System.Windows.Forms.Label label101;
+        private System.Windows.Forms.Button tabUdpServer_butSend8;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend2;
+        private System.Windows.Forms.Button tabUdpServer_butSend5;
+        private System.Windows.Forms.Label label102;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend8;
+        private System.Windows.Forms.Button tabUdpServer_butSend3;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend4;
+        private System.Windows.Forms.Label label103;
+        private System.Windows.Forms.Label label104;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend3;
+        private System.Windows.Forms.Button tabUdpServer_butSend4;
+        private System.Windows.Forms.Label label105;
+        private System.Windows.Forms.Button tabUdpServer_butSend9;
+        private System.Windows.Forms.Label label106;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend16;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend15;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend16;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend14;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend9;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend13;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend15;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend12;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend11;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend14;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend10;
+        private System.Windows.Forms.Label label107;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbLFSend9;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend13;
+        private System.Windows.Forms.Button tabUdpServer_butSend10;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend12;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend16;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend11;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend10;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend10;
+        private System.Windows.Forms.Label label108;
+        private System.Windows.Forms.CheckBox tabUdpServer_cbHexSend9;
+        private System.Windows.Forms.Button tabUdpServer_butSend11;
+        private System.Windows.Forms.Button tabUdpServer_butSend16;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend11;
+        private System.Windows.Forms.Label label109;
+        private System.Windows.Forms.Label label110;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend15;
+        private System.Windows.Forms.Button tabUdpServer_butSend12;
+        private System.Windows.Forms.Label label111;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend12;
+        private System.Windows.Forms.Button tabUdpServer_butSend15;
+        private System.Windows.Forms.Button tabUdpServer_butSend13;
+        private System.Windows.Forms.Label label112;
+        private System.Windows.Forms.Label label113;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend14;
+        private System.Windows.Forms.TextBox tabUdpServer_tbSend13;
+        private System.Windows.Forms.Label label114;
+        private System.Windows.Forms.Label label115;
+        private System.Windows.Forms.Button tabUdpServer_butSend14;
+        private System.Windows.Forms.ContextMenuStrip tabUdpServer_contextMenuStrip;
+        private System.Windows.Forms.ToolStripMenuItem tabUdpServer_RightClick_Clear;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator5;
+        private System.Windows.Forms.ToolStripMenuItem toolStripMenuItem5;
+        private System.Windows.Forms.ToolStripMenuItem tabUdpServer_RightClick_TxtDisp_None;
+        private System.Windows.Forms.ToolStripMenuItem tabUdpServer_RightClick_TxtDisp_Normal;
+        private System.Windows.Forms.ToolStripMenuItem tabUdpServer_RightClick_TxtDisp_AllHexExceptNL;
+        private System.Windows.Forms.ToolStripMenuItem tabUdpServer_RightClick_TxtDisp_AllHex;
+        private System.Windows.Forms.ToolStripMenuItem tabUdpServer_RightClick_OpenDir;
+        private System.Windows.Forms.ToolStripMenuItem tabUdpServer_RightClick_OpenFile;
+        private System.Windows.Forms.Button tabUdpSvr_butDisconnect;
+        private System.Windows.Forms.Label label96;
+        private ListBox tabUdpSvr_lbClientList;
     }
 }
 

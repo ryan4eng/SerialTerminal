@@ -154,10 +154,29 @@ namespace SerialTerminal
 
 		//text in the quick send boxes for the Serial Form.
 		public bool[] UdpClientLFCB { get; set; }
-		#endregion
+        #endregion
 
-		#region Programmer
-		public string Prog_Firmware_SPI
+        #region UDP Server
+        public string UdpServerPort { get; set; }
+
+        //directory to log data to when a tcp connection is open
+        public string UdpServer_LogDirectory { get; set; }
+
+        //the format that text will appear in the tcp tab. binary, text, non-ascii only etc.
+        public int UdpServer_DisplayLevel { get; set; }
+
+        //text in the quick send boxes for the Serial Form.
+        public string[] UdpServerTextBox { get; set; }
+
+        //text in the quick send boxes for the Serial Form.
+        public bool[] UdpServerHexCB { get; set; }
+
+        //text in the quick send boxes for the Serial Form.
+        public bool[] UdpServerLFCB { get; set; }
+        #endregion
+
+        #region Programmer
+        public string Prog_Firmware_SPI
         { get; set; }
 		#endregion
 	}

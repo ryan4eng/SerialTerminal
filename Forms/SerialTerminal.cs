@@ -30,8 +30,8 @@ namespace SerialTerminal.Main {
         private TCPTab.TCPClient cTcp;
         private TabTCPServer.TCPServer cTcpSvr;
         private TabUdpClient.UDPClient cUdpClient;
+        private TabUdpServer.UDPServer cUdpServer;
         private UtilTab.Util cUtil;
-        private ProgTab.Programmer cProg;
 
         private string Version_Number;
 
@@ -183,7 +183,6 @@ namespace SerialTerminal.Main {
             cSerial.InitButtons(this.tabSerial_splitContainer1);
             tabSerial_ddComPort.DropDown += new System.EventHandler(cSerial.serial_ComDropDown_Event);
 
-            tabSerial_butSerialProg.Click += (s, EventArgs) => { cSerial.bootloaderProgram_Click(s, EventArgs); };
             tabSerial_butOpen.Click += (s, EventArgs) => { cSerial.buttonOpenComms_Click(s, EventArgs, tabSerial_ddComPort.Text, tabSerial_ddBaudRate.Text, tabSerial_ddDataBits.Text, (System.IO.Ports.Parity)tabSerial_ddParity.SelectedIndex, (System.IO.Ports.StopBits)tabSerial_ddStopBits.SelectedIndex); };
             tabSerial_butClose.Click += (s, EventArgs) => { cSerial.buttonCloseComms_Click(s, new SerialTab.SerialTab.ButCloseArgs(true)); };
             tabSerial_cbRTS.CheckedChanged += (s, EventArgs) => { cSerial.rtsCheckBox_CheckedChanged(s, EventArgs, tabSerial_cbRTS.Checked); };
@@ -381,65 +380,47 @@ namespace SerialTerminal.Main {
             };
             #endregion
 
-            ///////////////////////////////////////////////////////
-            // Programmer Tab
-            #region PROGRAMMER
-            cProg = new ProgTab.Programmer();
-            this.tabProg_tbSpiFile.Text = ProgTab.Programmer.UpdateFileName(Config.Data.Prog_Firmware_SPI);
+            //////////////////////////////////////
+            // UDP Server
+            #region UDP Server
+            cUdpServer = new TabUdpServer.UDPServer(tabUdpServer_tbLog);
 
-            this.tabProg_butSpiBrowse.Click += (s, EventArgs) => { cProg.browse100_Click(s, EventArgs); };
+            if (Config.Data.UdpServer_DisplayLevel == GLOBAL.HEX_LEVEL_NONE)
+            {
+                tabUdpServer_RightClick_TxtDisp_None.Checked = true;
+            }
+            else if (Config.Data.UdpServer_DisplayLevel == GLOBAL.HEX_LEVEL_ALL_EXCEPT_NL)
+            {
+                tabUdpServer_RightClick_TxtDisp_AllHexExceptNL.Checked = true;
+            }
+            else if (Config.Data.UdpServer_DisplayLevel == GLOBAL.HEX_LEVEL_ALL)
+            {
+                tabUdpServer_RightClick_TxtDisp_AllHex.Checked = true;
+            }
+            else
+            {
+                tabUdpServer_RightClick_TxtDisp_Normal.Checked = true;
+                Config.Data.UdpServer_DisplayLevel = GLOBAL.HEX_LEVEL_NORMAL;  //force default if anything happens
+            }
 
-            this.tabProg_butSpiStart.Click += (s, EventArgs) => { cProg.StartProg_100_Click(s, EventArgs); };
+            cUdpServer.InitButtons(this.tabUdpServer_splitContainer);
+            tabUdpServer_butOpen.Click += (s, EventArgs) => { cUdpServer.Open(s, EventArgs, tabUdpServer_tbPort.Text); };
+            tabUdpServer_butClose.Click += (s, EventArgs) => { cUdpServer.Close(null); };
 
-            this.tabProg_butSpiStop.Click += (s, EventArgs) => { cProg.stop_Button_Click(s, EventArgs); };
-            this.tabProg_ButClearLog.Click += (s, EventArgs) => { cProg.ClearTB_Click(s, EventArgs); };
+            //TabUdpServer.UDPServer.AppendTCP += delegate (string data, Color txtColor, bool newLineCheck) {
+            //	this.BeginInvoke((MethodInvoker)(delegate () {
+            //		if (newLineCheck && (tabSerial_tbLog.Text != "") && (tabSerial_tbLog.Text[tabSerial_tbLog.TextLength - 1] != '\r') && (tabSerial_tbLog.Text[tabSerial_tbLog.TextLength - 1] != '\n')) {
+            //			data = "\n" + data;
+            //		}
 
-            // delegates
-            ProgTab.Programmer.ClearTB_Event += delegate () { this.Invoke((MethodInvoker)(delegate () { prog_Log_TB.Clear(); })); };
-            //ProgTab.Programmer.SetHex100_TB += delegate (string data) { this.Invoke((MethodInvoker)(delegate () { tabProg_tbSpiFile.Text = data; })); };
-            ProgTab.Programmer.AppendLog_TB += delegate (string data, Color txtColor) {
-                this.Invoke((MethodInvoker)(delegate () { Util.AppendRTB(prog_Log_TB, data, txtColor); }));
-            };
-            ProgTab.Programmer.SetLog_TB += delegate (string data, Color txtColor) {
-                this.Invoke((MethodInvoker)(delegate () {
-                    //check if app was force quit
-                    //silly work around to try and get it on the same line!
-                    if (data[0] == '-' || data[0] == '#') {
-                        int start = prog_Log_TB.Text.LastIndexOf('\n') + 1;
-                        int end = prog_Log_TB.TextLength;
-                        prog_Log_TB.SelectionStart = start;
-                        prog_Log_TB.Text = prog_Log_TB.Text.Substring(0, start) + data;
+            //		Util.AppendRTB(tabTcp_tbLog, data, txtColor);
+            //	}));
+            //};
 
-                        prog_Log_TB.Select(start, end - start);
-                        prog_Log_TB.SelectionColor = txtColor;
-
-                        //reset color to defaults
-                        prog_Log_TB.SelectionLength = 0;
-                        prog_Log_TB.SelectionColor = tabSerial_tbLog.ForeColor;
-                    }
-                    else {
-                        if (prog_Log_TB.Text.Length > 0) {
-                            prog_Log_TB.AppendText("\n");
-                        }
-
-                        Util.AppendRTB(prog_Log_TB, data + "\n", txtColor);
-                    }
-                }));
-            };
-
-            ProgTab.Programmer.StopProg_Button += delegate (bool enable) { this.Invoke((MethodInvoker)(delegate () { tabProg_butSpiStop.Enabled = enable; })); };
-
-            ProgTab.Programmer.StartProg_Button += delegate (string text, bool enable) {
-                this.Invoke((MethodInvoker)(delegate () {
-                    this.tabProg_butSpiStart.Text = text;
-                    this.tabProg_butSpiStart.Enabled = enable;
-                }));
-            };
-
-            ProgTab.Programmer.RestartTimer += delegate () {
+            TabUdpServer.UDPServer.SetCommButt += delegate (bool open) {
                 this.BeginInvoke((MethodInvoker)(delegate () {
-                    cProg.serialTimer.Stop();
-                    cProg.serialTimer.Start();
+                    tabUdpServer_butOpen.Enabled = !open;
+                    tabUdpServer_butClose.Enabled = open;
                 }));
             };
             #endregion
@@ -533,6 +514,21 @@ namespace SerialTerminal.Main {
                 Config.Data.UdpClientTextBox[i] = this.Controls.Find("tabUdpClient_tbSend" + (i + 1), true)[0].Text;
                 Config.Data.UdpClientHexCB[i] = ((CheckBox)this.Controls.Find("tabUdpClient_cbHexSend" + (i + 1), true)[0]).Checked;
                 Config.Data.UdpClientLFCB[i] = ((CheckBox)this.Controls.Find("tabUdpClient_cbLFSend" + (i + 1), true)[0]).Checked;
+            }
+
+            ////////////////////////
+            //Udp Server Tab
+            Config.Data.UdpServerPort = tabUdpServer_tbPort.Text;
+
+            Config.Data.UdpServerTextBox = new string[16];
+            Config.Data.UdpServerLFCB = new bool[16];
+            Config.Data.UdpServerHexCB = new bool[16];
+
+            for (int i = 0; i < 16; i++)
+            {
+                Config.Data.UdpServerTextBox[i] = this.Controls.Find("tabUdpServer_tbSend" + (i + 1), true)[0].Text;
+                Config.Data.UdpServerHexCB[i] = ((CheckBox)this.Controls.Find("tabUdpServer_cbHexSend" + (i + 1), true)[0]).Checked;
+                Config.Data.UdpServerLFCB[i] = ((CheckBox)this.Controls.Find("tabUdpServer_cbLFSend" + (i + 1), true)[0]).Checked;
             }
 
             Config.SerializeToXML();
@@ -786,7 +782,6 @@ namespace SerialTerminal.Main {
             this.WindowState = FormWindowState.Normal;
         }
 
-        //com toggle will not disable the bootloaderStepProgrammerButton
         public void ProcessAdvancedSettings() {
             if (Config.Data.AdvancedSettings) {
                 if (cSerial.IsOpen()) {
@@ -796,8 +791,6 @@ namespace SerialTerminal.Main {
                     tabSerial_ddDataBits.Enabled = false;
                     tabSerial_ddParity.Enabled = false;
                     tabSerial_ddStopBits.Enabled = false;
-
-                    tabSerial_butSerialProg.Enabled = true;
                 }
                 else {
                     tabSerial_ddComPort.Enabled = true;
@@ -806,8 +799,6 @@ namespace SerialTerminal.Main {
                     tabSerial_ddDataBits.Enabled = true;
                     tabSerial_ddParity.Enabled = true;
                     tabSerial_ddStopBits.Enabled = true;
-
-                    tabSerial_butSerialProg.Enabled = false;
                 }
             }
             else {
@@ -824,8 +815,6 @@ namespace SerialTerminal.Main {
                 tabSerial_ddDataBits.Enabled = false;
                 tabSerial_ddParity.Enabled = false;
                 tabSerial_ddStopBits.Enabled = false;
-
-                tabSerial_butSerialProg.Enabled = false;
             }
         }
 

@@ -159,11 +159,6 @@ namespace SerialTerminal.TabTCPServer {
 		private void Connection_Threaded(string connectionName, TcpClient client) {
 			System.IO.StreamWriter macLog = null;
 
-			string path = "";
-			bool writeHeader = false;
-			//System.Timers.Timer t = new System.Timers.Timer();
-			//t.Interval = 10*1000;
-
 			try {
 				StringBuilder sb = new StringBuilder();
 				while (true) {
@@ -178,7 +173,7 @@ namespace SerialTerminal.TabTCPServer {
 					}
 				}
 			}
-			catch (Exception e) {
+			catch (Exception) {
 				PreprocessAppend("Closed connection " + connectionName + "\r\n", Color.Blue);
 			}
 
