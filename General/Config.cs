@@ -89,6 +89,8 @@ namespace SerialTerminal
 
 		public int Serial_DisplayLevel { get; set; }
 
+        public bool Serial_AutoReopen { get; set; }
+
 		//Test firmware location for options
 		public string SerialFlashHexLocation { get; set; }
 

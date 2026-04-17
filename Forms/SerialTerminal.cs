@@ -194,6 +194,10 @@ namespace SerialTerminal.Main {
                 cSerial.ReopenAutomatically(this.cbSerialReOpen.Checked);
             };
 
+            // Restore persisted state - must be after CheckedChanged is hooked up
+            // so that ReopenAutomatically() is called to sync the internal flag.
+            this.cbSerialReOpen.Checked = Config.Data.Serial_AutoReopen;
+
             if (Config.Data.Serial_DisplayLevel == GLOBAL.HEX_LEVEL_NONE) {
                 tabSerial_rightClick_NoSpecial.Checked = true;
             }
@@ -535,6 +539,7 @@ namespace SerialTerminal.Main {
                 Config.Data.UdpServerLFCB[i] = ((CheckBox)this.Controls.Find("tabUdpServer_cbLFSend" + (i + 1), true)[0]).Checked;
             }
 
+            Config.Data.Serial_AutoReopen = this.cbSerialReOpen.Checked;
             Config.SerializeToXML();
         }
         #endregion
