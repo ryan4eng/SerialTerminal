@@ -463,6 +463,8 @@ namespace SerialTerminal.Main {
 
         #region Form Closing - Save Data
         private void SerialTerminal_FormClosing(object sender, FormClosingEventArgs e) {
+            cSerial.Shutdown();
+
             Config.Data.ComPort = tabSerial_ddComPort.Text;
             Config.Data.BaudRate = tabSerial_ddBaudRate.Text;
             Config.Data.DataBits = tabSerial_ddDataBits.Text;

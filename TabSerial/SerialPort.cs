@@ -427,6 +427,16 @@ namespace SerialTerminal.SerialTab {
             }
         }
 
+        public void Shutdown() {
+            var threadToJoin = rxThread;
+            this.portOpen = false;
+
+            try { openPortThread?.Interrupt(); } catch (Exception) { }
+            try { if (sp.IsOpen) sp.Close(); } catch (Exception) { }
+
+            threadToJoin?.Join(2000);
+        }
+
         public void buttonCloseComms_Click(bool userClosed, bool reopenEnded) {
             if (userClosed) {
                 if (this.openPortThread == null) {
